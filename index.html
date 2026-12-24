@@ -1,0 +1,1708 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#17203d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Science Quest">
+<link rel="icon" href="./icons/icon-192.png">
+
+</head><body>
+<title>Science Quest classes 6 to 8</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Science learning games for classes 6, 7 and 8. Chapter notes, quizzes, sorting and memory games, virtual labs, and two-player battles on one screen. Colourful and interactive, with zoom, full screen and desktop mode.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800&display=swap">
+<style>
+:root{--bg:#eef2fb;--card:#fff;--ink:#17203d;--mut:#57617f;--line:#d6ddf0;--acc:#3b4cca;--on:#fff;--good:#12855a;--bad:#c2334d;--gold:#d98e04;--soft:#e4e9fa;
+--c6:#1f9d6b;--c7:#e0671b;--c8:#7a4fd6;--p1:#e23d6d;--p2:#1583c9;
+--disp:"Baloo 2","Trebuchet MS",system-ui,sans-serif;--body:Nunito,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0e1330;--card:#181f45;--ink:#eef1ff;--mut:#a9b2d8;--line:#2d3769;--acc:#8b9bff;--on:#0e1330;--good:#3fd39a;--bad:#ff7d93;--gold:#ffc44d;--soft:#222b59}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0e1330;--card:#181f45;--ink:#eef1ff;--mut:#a9b2d8;--line:#2d3769;--acc:#8b9bff;--on:#0e1330;--good:#3fd39a;--bad:#ff7d93;--gold:#ffc44d;--soft:#222b59}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 16px/1.5 var(--body)}
+:fullscreen{background:var(--bg);overflow:auto}
+h1,h2,h3{font-family:var(--disp);line-height:1.15;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#app{width:100%;max-width:1180px;margin:0 auto;padding-block:12px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.brand{font:800 1.35rem var(--disp);background:none;border:0;padding:0;display:flex;gap:8px;align-items:center}
+.tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tools button,.btn{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:6px 12px;font-weight:800;box-shadow:0 3px 0 var(--line)}
+.btn:active,.tools button:active{transform:translateY(2px);box-shadow:none}
+.btn.pri,.tools button[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.tile{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:14px;display:flex;gap:12px;align-items:center;box-shadow:0 5px 0 var(--line);transition:transform .15s;min-width:0}
+.tile:hover{transform:translateY(-3px);border-color:var(--c,var(--acc))}
+.tile b{font:700 1.05rem/1.2 var(--disp);display:block}
+.tile small{color:var(--mut);display:block;font-size:.82rem;line-height:1.35}
+.ico{flex:none;width:58px;height:58px;border-radius:16px;background:var(--c,var(--acc));display:grid;place-items:center}
+.ico svg{width:44px;height:44px}
+.sec{margin:20px 0 10px;font-size:1.35rem}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px;min-width:0}
+.notes{margin:0;padding-left:20px;display:grid;gap:8px}
+.notes li::marker{color:var(--c,var(--acc))}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:12px}
+.pill{background:var(--soft);border-radius:99px;padding:4px 12px;font-weight:800;font-variant-numeric:tabular-nums}
+.q{font:700 1.3rem/1.3 var(--disp);margin:6px 0 14px}
+.opts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.opt{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 14px;text-align:left;box-shadow:0 4px 0 var(--line);min-width:0}
+.opt.ok{background:var(--good);border-color:var(--good);color:var(--on)}
+.opt.no{background:var(--bad);border-color:var(--bad);color:var(--on)}
+.meter{height:10px;background:var(--soft);border-radius:9px;overflow:hidden;margin-bottom:12px}
+.meter i{display:block;height:100%;background:var(--c,var(--acc));width:0}
+.cards{display:grid;gap:8px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.mc{aspect-ratio:4/3;border-radius:14px;border:2px solid var(--line);background:var(--c,var(--acc));color:#fff;font:700 .95rem/1.2 var(--body);padding:4px;overflow:auto;overflow-wrap:anywhere}
+.mc.up{background:var(--card);color:var(--ink)}
+.mc.done{background:var(--good);color:var(--on);border-color:var(--good)}
+.bins{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-top:14px}
+.bin{min-height:150px;border:3px dashed var(--line);border-radius:18px;background:var(--card);padding:10px;display:flex;flex-direction:column;gap:6px;align-items:center}
+.bin h3{font-size:1rem;text-align:center}
+.bin.hot{border-color:var(--gold);background:var(--soft)}
+.chip{background:var(--soft);border-radius:10px;padding:2px 10px;font-size:.9rem}
+.drag{display:block;margin:0 auto;touch-action:none;user-select:none;cursor:grab;background:var(--gold);color:#1c1400;border:0;border-radius:16px;padding:14px 24px;font:800 1.2rem var(--disp);box-shadow:0 5px 0 rgba(0,0,0,.25);position:relative;z-index:3}
+.shake{animation:sh .35s}
+@keyframes sh{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.duel{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.pl{border:3px solid var(--p);border-radius:20px;padding:12px;background:var(--card);min-width:0}
+.pl h3{color:var(--p);display:flex;justify-content:space-between;gap:6px}
+.pl .opts{grid-template-columns:1fr}
+.pl .opt{padding:8px 10px}
+kbd{background:var(--soft);border-radius:5px;padding:0 6px;font:800 .8rem ui-monospace,monospace}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:360px;margin:0 auto}
+.cell{aspect-ratio:1;border-radius:18px;border:2px solid var(--line);background:var(--card);font:800 2.6rem var(--disp)}
+.cell.win{background:var(--gold)}
+.word{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.word span{width:1.9rem;border-bottom:4px solid var(--ink);text-align:center;font:800 1.6rem var(--disp)}
+.word span.sp{border:0;width:.8rem}
+.keys{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.keys button{width:2.5rem;height:2.7rem;padding:0}
+.keys button:disabled{opacity:.3}
+.screen{background:#0b1030;border-radius:20px;overflow:hidden;line-height:0}
+.screen canvas{width:100%;height:auto;touch-action:none}
+.ctrl{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.ctrl label{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ctrl input[type=range]{width:180px;accent-color:var(--acc)}
+.ctrl input[type=number]{font:inherit;width:6rem;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:4px 8px}
+.info{margin-top:10px;background:var(--soft);border-radius:14px;padding:10px 14px}
+.seq{display:flex;flex-direction:column;gap:8px;max-width:620px}
+.center{text-align:center}
+.big{font:800 2.4rem var(--disp);color:var(--gold)}
+#toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:12px;z-index:20;max-width:90%}
+.narrow .duel{grid-template-columns:1fr}
+.narrow .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.narrow .mc{font-size:.78rem;aspect-ratio:1}
+.wide .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:16px;align-items:start}
+.split{display:grid;gap:16px}
+.focus header .brand{display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.space{position:relative;overflow:hidden;border-radius:28px;background:radial-gradient(circle at 50% 110%,#3a2a78,#141a4a 55%,#090d26);color:#fff;text-align:center}
+.space canvas{position:absolute;inset:0;width:100%;height:100%}
+.space .inner{position:relative;padding:24px 14px}
+.space h1{font-size:3rem;font-weight:800;color:#ffd45e;text-shadow:0 4px 0 #7a3d00}
+.space p{margin:4px 0;color:#d5dcff}
+.space .sm{font-size:.85rem}
+.worlds{display:flex;justify-content:center;align-items:flex-start;gap:6%;margin:18px 0}
+.world{background:none;border:0;color:#fff;padding:4px;display:flex;flex-direction:column;align-items:center;min-width:0;flex:0 1 190px}
+.world.w7{margin-top:26px}
+.globe{width:128px;height:128px;max-width:100%;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 32% 28%,#fff8,transparent 30%),radial-gradient(circle at 70% 75%,#0007,transparent 60%),var(--c);box-shadow:0 0 34px var(--c);animation:float 4s ease-in-out infinite;margin-bottom:8px}
+.w7 .globe{animation-delay:-1.3s}.w8 .globe{animation-delay:-2.6s}
+.globe .ico{width:80px;height:80px;background:transparent!important}
+.globe svg{width:70px;height:70px}
+.world:hover .globe{transform:scale(1.08)}
+.world b{font:800 1.5rem var(--disp)}
+.world small{color:#cdd5ff}
+@keyframes float{50%{translate:0 -10px}}
+.badge{background:#ffffff1f;border:1px solid #ffffff40;border-radius:99px;padding:3px 14px;font-weight:800}
+.menus{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.narrow .menus,#app:not(.wide) .menus{grid-template-columns:repeat(2,minmax(0,1fr))}
+.menu{border:0;border-radius:22px;background:var(--c);color:#fff;padding:16px;text-align:left;box-shadow:0 6px 0 #0004;min-width:0;transition:transform .15s}
+.menu:hover{transform:translateY(-4px)}
+.menu b{display:block;font:800 1.2rem var(--disp);margin-top:8px}
+.menu small{display:block;line-height:1.35}
+.levels{display:inline-flex;gap:4px;background:var(--soft);padding:4px;border-radius:16px}
+.levels .lv{border:0;background:var(--card);color:var(--ink);border-radius:12px;padding:5px 12px;font-weight:800}
+.levels .lv-easy[aria-pressed=true]{background:#14794f;color:#fff}
+.levels .lv-medium[aria-pressed=true]{background:#9a5b00;color:#fff}
+.levels .lv-hard[aria-pressed=true]{background:#b32642;color:#fff}
+.space .levels{background:#ffffff24}
+.note{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:8px}
+.note summary{cursor:pointer;font:700 1.05rem var(--disp)}
+.note ul{margin:10px 0}
+.narrow .globe{width:88px;height:88px}
+.narrow .globe svg{width:50px;height:50px}
+.narrow .globe .ico{width:56px;height:56px}
+.narrow .world small{font-size:.75rem}
+.narrow .space h1{font-size:2.2rem}
+</style>
+<div id="app">
+<header><div class="row"><button type="button" id="bk" class="btn pri" hidden>← Back</button><button type="button" class="brand" id="home">⚛ Science Quest</button></div>
+<div class="tools"><button type="button" id="zo" aria-label="Zoom out">A−</button><button type="button" id="zv" aria-label="Reset zoom">100%</button><button type="button" id="zi" aria-label="Zoom in">A+</button><button type="button" id="bd" aria-pressed="false">Desktop</button><button type="button" id="bf" aria-pressed="false">Full screen</button><button type="button" id="bs">Sound on</button></div></header>
+<main id="main"></main>
+</div>
+<script type="text/plain" id="data">
+#6|1|The Wonderful World of Science|flask|
+N Science is a way of thinking, observing and doing things to understand the world.
+N Curiosity is the starting point: keep asking "how" and "why".
+N Scientific method: Observe → Question → Guess → Test → Check the result.
+N A cook, a cycle mechanic or an electrician solving a problem works like a scientist.
+N New discoveries can correct old ideas. Scientists often work in teams.
+Q What do we need most to start learning science?|Curiosity|A costly lab|A good memory|A microscope
+Q Science is like a giant puzzle where each discovery is a…|New piece|Finished picture|Puzzle box|Lost corner
+Q Your pen stops writing. What do you do after guessing the ink is over?|Test the guess by checking the refill|Throw the pen away|Buy a new notebook|Stop asking
+Q Who can use the scientific method?|Anyone|Only scientists in labs|Only adults|Only teachers
+Q What happens when a new discovery shows an old idea was wrong?|Our understanding changes|Science stops|All old science is thrown away|Nothing at all
+Q Which planet is the only one known to have life?|Earth|Mars|Venus|Jupiter
+Q If you cannot find an answer alone, it is good to…|Ask friends and work together|Give up|Copy any answer|Ignore the question
+Q The first step of the scientific method is to…|Observe something|Write the result|Draw a graph|Announce the answer
+M Curiosity=Wanting to know more
+M Observe=Look carefully
+M Guess=Possible answer to a question
+M Experiment=A test of our guess
+M Scientist=One who uses the scientific method
+M Discovery=Something newly found out
+O Steps of the scientific method: Observe something > Ask a question > Make a guess > Test it with experiments > Check the result
+S Scientific or not?: Scientific habit=Asking why,Testing a guess,Observing carefully,Recording results ; Not scientific=Believing without checking,Refusing to change your mind,Guessing and never testing,Hiding results
+T Science is only a list of facts to memorise.|0
+T A mechanic finding a tyre leak can be using the scientific method.|1
+T Scientific ideas can never change.|0
+T Science is often done in teams.|1
+T You need a laboratory to ask a scientific question.|0
+
+#6|2|Diversity in the Living World|leaf|
+N Biodiversity is the variety of plants and animals in a region.
+N Plants by stem: herbs (soft, green), shrubs (woody, branch near ground), trees (tall, thick woody stem).
+N Dicots: two cotyledons, net-like (reticulate) veins, taproot. Monocots: one cotyledon, parallel veins, fibrous roots.
+N Habitat is the natural home. It can be terrestrial (land) or aquatic (water).
+N Adaptations are features that help living things survive, like a camel's wide hooves. Protect habitats to protect biodiversity.
+Q The variety of plants and animals in a region is called…|Biodiversity|Habitat|Adaptation|Venation
+Q A rose plant with woody stems branching near the ground is a…|Shrub|Herb|Tree|Creeper
+Q Net-like veins on a leaf are called…|Reticulate venation|Parallel venation|Fibrous venation|Taproot
+Q Which plant has fibrous roots?|Grass|Mustard|Hibiscus|Chickpea
+Q Animals that live both in water and on land are…|Amphibians|Monocots|Herbs|Terrestrial only
+Q Why do deodar trees have sloping branches?|So snow slides off|To store water|To catch fish|To climb walls
+Q How many humps does the cold desert camel of Ladakh have?|Two|One|Three|None
+Q Sacred groves are…|Forest patches protected by local people|Fish ponds|Desert farms|Zoos
+M Herb=Small plant with soft green stem
+M Climber=Weak stem, needs support
+M Habitat=Natural home of a living thing
+M Cotyledon=Seed part; one or two
+M Taproot=One main root with side roots
+M Adaptation=Feature that helps survival
+S Sort the plants by group: Monocot=Wheat,Maize,Banana,Grass ; Dicot=Chickpea,Hibiscus,Mustard,Mango
+S Where do they live?: Land habitat=Camel,Goat,Deodar tree,Cactus ; Water habitat=Fish,Octopus,Seaweed,Whale
+T Banana leaves have parallel venation.|1
+T Dicot plants usually have fibrous roots.|0
+T A cactus stores water in its thick fleshy stem.|1
+T Creepers need support to climb up.|0
+T Loss of habitat threatens animals like the Great Indian Bustard.|1
+
+#6|3|Mindful Eating|plate|
+N Nutrients: carbohydrates and fats give energy, proteins build the body, vitamins and minerals protect it.
+N Roughage helps digestion. Water helps absorb nutrients and remove waste.
+N Tests: starch + iodine → blue-black. Fat → oily patch on paper. Protein + copper sulphate + caustic soda → violet.
+N A balanced diet has all nutrients, roughage and water in the right amounts.
+N Millets (jowar, bajra, ragi) are very nutritious. Eating local food cuts food miles. Do not waste food.
+Q Which nutrient is called body-building food?|Protein|Carbohydrate|Fat|Vitamin
+Q Iodine solution turns blue-black when food has…|Starch|Fat|Protein|Water
+Q An oily patch on paper shows the food has…|Fat|Starch|Minerals|Roughage
+Q Lack of iodine causes…|Goitre|Scurvy|Rickets|Anaemia
+Q Which mineral is important for blood?|Iron|Iodine|Calcium|Sodium
+Q Which vitamin is linked to vision?|Vitamin A|Vitamin C|Vitamin D|Vitamin K
+Q The total distance food travels from producer to consumer is…|Food miles|Food chain|Food web|Food test
+Q Which of these is a millet?|Ragi|Rice|Potato|Paneer
+M Vitamin C=Helps healing; lack causes scurvy
+M Vitamin D=Bone health
+M Calcium=Bones
+M Roughage=Dietary fibre
+M Glucose=Instant energy
+M FSSAI=Regulates food quality in India
+S Sort the food by its main job: Energy giving=Rice,Potato,Ghee,Wheat ; Body building=Pulses,Eggs,Milk,Fish ; Protective=Guava,Spinach,Carrot,Orange
+T Junk food has many calories but few nutrients.|1
+T Roughage is digested to give most of our energy.|0
+T A violet colour in the test shows protein.|1
+T Iodised salt helps prevent goitre.|1
+T Everyone needs exactly the same amount of food.|0
+
+#6|4|Exploring Magnets|magnet|magnet
+N Magnetic materials (iron, nickel, cobalt) are attracted. Wood, plastic, rubber and glass are not.
+N A magnet has North and South poles. Attraction is strongest there. Poles always come in pairs.
+N Like poles repel. Unlike poles attract. Repulsion is the sure test for a magnet.
+N A freely hanging magnet rests North–South. A compass uses this.
+N Heating, dropping or hammering can spoil a magnet. Store with wood between and keepers across the ends.
+Q Which material is attracted by a magnet?|Iron|Rubber|Glass|Wood
+Q A natural magnet is called…|Lodestone|Keeper|Compass|Ring magnet
+Q North pole brought near North pole will…|Repel|Attract|Do nothing|Stick
+Q If a bar magnet is broken into two pieces…|Each piece has both poles|One has only North|Magnetism is always lost|Neither has poles
+Q A freely suspended magnet comes to rest pointing…|North–South|East–West|Up–Down|Any direction
+Q The sure test to know an object is a magnet is…|Repulsion|Attraction|Its colour|Its weight
+Q Where do iron filings stick most on a bar magnet?|Near the ends|In the middle|Evenly everywhere|Nowhere
+Q Why does a compass work?|Earth acts like a giant magnet|The Sun pulls the needle|Wind turns it|The needle is plastic
+M Lodestone=Natural magnet
+M Poles=Ends where attraction is strongest
+M Compass=Direction finder
+M Repel=Push apart
+M Attract=Pull together
+M Keeper=Soft iron used while storing
+S Magnetic or not?: Magnetic=Iron nail,Steel pin,Nickel coin,Cobalt piece ; Non-magnetic=Wooden spoon,Plastic ruler,Glass marble,Rubber band
+T A magnet can have only one pole.|0
+T Magnetic effect can pass through cardboard.|1
+T Unlike poles repel each other.|0
+T Hammering can weaken a magnet.|1
+T The North-seeking end of a compass needle is called its North pole.|1
+
+#6|5|Measurement of Length and Motion|ruler|ruler
+N A measurement has a number and a unit. Handspans differ from person to person, so we need standard units.
+N SI unit of length is the metre. 1 m = 100 cm, 1 cm = 10 mm, 1 km = 1000 m.
+N Keep the scale along the object and the eye directly above the mark. With a broken scale, subtract the starting reading.
+N Measure a curved line with a thread or a flexible tape.
+N An object moves if its position changes with time compared to a reference point.
+Q SI unit of length is…|Metre|Handspan|Inch|Foot
+Q 1 kilometre equals…|1000 m|100 m|10 m|10000 m
+Q A scale reads 1.0 cm at the start and 7.5 cm at the end. Length?|6.5 cm|7.5 cm|8.5 cm|1.0 cm
+Q Why are handspans not good units?|They differ between people|They are too long|They cannot be counted|They are SI units
+Q Best tool to measure the girth of a tree?|Flexible measuring tape|15 cm scale|Metre rod held straight|Protractor
+Q One inch equals…|2.54 cm|1 cm|10 cm|25.4 cm
+Q A passenger sitting in a moving bus is at rest relative to…|The bus|Trees outside|The road|A bus stop
+Q The correct way to write ten centimetres is…|10 cm|10 cms|10 Cm.|10cms.
+M Millimetre=Smallest mark on a 15 cm scale
+M Kilometre=1000 metres
+M Angula=Ancient Indian unit
+M Reference point=Fixed point to describe position
+M Motion=Position changes with time
+M Rest=Position does not change
+S Which unit fits best?: Millimetre=Thickness of a coin,Length of an ant,Tip of a pencil ; Metre=Length of a classroom,Height of a door,Length of a sari ; Kilometre=Delhi to Jaipur,Length of a river,A long bus trip
+T 1 cm equals 100 mm.|0
+T Your eye should be directly above the mark while reading.|1
+T The same object can be at rest for one observer and moving for another.|1
+T We add "s" to make cm plural.|0
+T A broken scale can never be used.|0
+
+#6|6|Materials Around Us|cube|
+N Objects are made of materials. We pick a material by its properties and the use.
+N Lustrous materials shine (metals). Hard materials resist scratching.
+N Transparent: see clearly. Translucent: see unclearly. Opaque: cannot see through.
+N Soluble substances dissolve in water (sugar, salt). Sand and chalk are insoluble.
+N Matter has mass and occupies space (volume). Grouping materials is classification.
+Q Materials through which we see clearly are…|Transparent|Translucent|Opaque|Lustrous
+Q Butter paper is…|Translucent|Transparent|Opaque|Soluble
+Q Which dissolves in water?|Salt|Sand|Chalk powder|Sawdust
+Q Anything with mass and volume is…|Matter|Light|Lustre|Shadow
+Q Which material is lustrous?|Copper|Paper|Wood|Rubber
+Q Which gas dissolved in water helps fish?|Oxygen|Nitrogen only|Hydrogen|Helium
+Q Arranging things into groups by common properties is…|Classification|Evaporation|Filtration|Measurement
+Q Which is hardest?|Iron|Sponge|Rubber|Candle wax
+M Lustre=Shine
+M Volume=Space occupied
+M Mass=Measured in kg
+M Opaque=Cannot see through
+M Soluble=Dissolves completely
+M ORS=Useful solution for the body
+S Can you see through it?: Transparent=Clear glass,Clean water,Air,Cellophane ; Translucent=Butter paper,Frosted glass,Oiled paper ; Opaque=Wood,Cardboard,Brick wall,Steel plate
+S Does it dissolve in water?: Soluble=Sugar,Salt,Vinegar,Glucose ; Insoluble=Sand,Chalk powder,Sawdust,Oil
+T One material can be used to make many objects.|1
+T Oil mixes completely with water.|0
+T All materials occupy space.|1
+T A candle is harder than a stone.|0
+T Metals may lose their shine due to air and moisture.|1
+
+#6|7|Temperature and its Measurement|thermo|thermo
+N Touch is not reliable. Temperature tells how hot or cold a body is.
+N Normal human body temperature is about 37.0 °C (98.6 °F).
+N Clinical thermometers measure body temperature. Laboratory thermometers usually range −10 °C to 110 °C.
+N Kelvin is the SI unit: K = °C + 273.15. No degree sign with K.
+N Anna Mani, the "Weather Woman of India", built many weather instruments.
+Q A reliable measure of hotness is…|Temperature|Touch|Colour|Weight
+Q Normal human body temperature is about…|37 °C|98.6 °C|100 °C|27 °C
+Q SI unit of temperature is…|Kelvin|Celsius|Fahrenheit|Metre
+Q 0 °C in kelvin is…|273.15 K|0 K|100 K|373.15 K
+Q Why are mercury thermometers being phased out?|Mercury is toxic|Mercury is costly water|They need batteries|They cannot measure heat
+Q While reading a laboratory thermometer, the bulb should…|Stay in the liquid without touching the sides|Be taken out first|Touch the bottom|Be held in your hand
+Q A thermometer that measures without touching is the…|Infrared thermometer|Room thermometer|Mercury thermometer|Lab thermometer
+Q Who is called the Weather Woman of India?|Anna Mani|Kalpana Chawla|Janaki Ammal|Asima Chatterjee
+M Clinical thermometer=Body temperature
+M Laboratory thermometer=Experiments
+M 98.6 °F=Normal body temperature
+M Celsius=Scale written °C
+M Kelvin=SI unit K
+M Infrared=Non-contact measurement
+S Which thermometer?: Clinical=Checking fever,Child's body heat ; Laboratory=Boiling water,Melting ice,Hot oil in an experiment ; Room thermometer=Air in a classroom,Daily room warmth
+T Our sense of touch can mislead us about hotness.|1
+T A lab thermometer should be held tilted.|0
+T Temperature stays constant while ice melts.|1
+T We write 300 °K.|0
+T Armpit readings are a little lower than actual body temperature.|1
+
+#6|8|States of Water|drop|states
+N Water exists as ice (solid), water (liquid) and water vapour (gas).
+N Heating: melting and evaporation. Cooling: condensation and freezing.
+N Evaporation is faster with more surface area, higher temperature and wind; slower in humid air.
+N Evaporation causes cooling, which is why a matka keeps water cool.
+N Water cycle: evaporation → clouds form by condensation → rain, hail or snow.
+Q Liquid water changing to vapour is…|Evaporation|Condensation|Freezing|Melting
+Q Drops outside a glass of ice water come from…|Water vapour in the air|Water leaking through glass|Melted ice jumping out|The table
+Q Ice changing to water is…|Melting|Freezing|Condensation|Evaporation
+Q Clothes dry slowly on a rainy day because of…|High humidity|Too much wind|Low humidity|Strong sunlight
+Q Water dries fastest in…|A wide plate|A bottle cap|A narrow bottle|A closed jar
+Q Why is water in a matka cool?|Water seeps through pores and evaporates|Clay is made of ice|It blocks all air|Clay adds cold
+Q Clouds are made of…|Tiny water droplets|Smoke only|Cotton|Oxygen only
+Q Which state has a fixed shape?|Ice|Water|Water vapour|Steam
+M Melting=Solid to liquid
+M Freezing=Liquid to solid
+M Evaporation=Liquid to gas
+M Condensation=Gas to liquid
+M Humidity=Water vapour in the air
+M Dew=Droplets on plants
+O The water cycle: Sun heats oceans and land > Water evaporates > Vapour rises and cools > It condenses into clouds > Drops grow heavy and fall as rain
+S Which state is it?: Solid=Ice,Hail,Snow ; Liquid=Rain water,Dew drop,Pond water ; Gas=Water vapour,Humidity in air
+T Water vapour is invisible.|1
+T Wind makes evaporation slower.|0
+T Sweating helps cool the body.|1
+T Liquid water keeps the shape of its own, whatever the container.|0
+T Condensation happens when vapour meets a cold surface.|1
+
+#6|9|Methods of Separation|sieve|
+N We separate mixtures to remove unwanted parts or collect useful ones.
+N Handpicking, threshing (beating stalks), winnowing (wind carries light husk) and sieving (size).
+N Sedimentation: heavy solids settle. Decantation: pour off the upper liquid.
+N Filtration: solid stays as residue; the clear liquid is the filtrate.
+N Evaporation recovers salt from water. Churning gets butter from curd.
+Q Separating husk from grain using wind is…|Winnowing|Sieving|Churning|Filtration
+Q Salt is obtained from seawater by…|Evaporation|Handpicking|Winnowing|Threshing
+Q Butter is separated from curd by…|Churning|Filtering|Sieving|Decantation
+Q Beating stalks to get grain is…|Threshing|Winnowing|Sedimentation|Churning
+Q Bran is removed from flour by…|Sieving|Evaporation|Decantation|Churning
+Q Pouring off the clear liquid after solids settle is…|Decantation|Filtration|Sieving|Winnowing
+Q The clear liquid that passes a filter is called…|Filtrate|Residue|Sediment|Husk
+Q Handpicking works best when the unwanted part is…|Small in quantity and easy to see|Dissolved|Very fine powder|A gas
+M Residue=Solid left on the filter
+M Filtrate=Liquid that passes through
+M Sedimentation=Heavy solids settle
+M Winnowing=Uses wind
+M Threshing=Beating harvested stalks
+M Churning=Gets butter
+S Pick the right method: Handpicking=Stones in rice,Peppercorns in pulao ; Sieving=Bran in flour,Pebbles in sand ; Filtration=Tea leaves in tea,Muddy water through cloth ; Evaporation=Salt in water
+O Cleaning muddy water: Keep the muddy water still > Let mud settle > Pour off the upper water > Filter it through paper or cloth
+T Winnowing works well in a closed room with no air.|0
+T Sieving depends on particle size.|1
+T Filtration can separate dissolved salt from water.|0
+T Oil forms the upper layer over water.|1
+T Threshing machines can also winnow grain.|1
+
+#6|10|Living Creatures|sprout|
+N Living things move, grow, need food, respire, excrete, respond to stimuli, reproduce and die.
+N Seeds need water and air to germinate. Sunlight is not needed to germinate a bean, but the seedling needs it.
+N Roots grow downwards; shoots grow up and towards light. J.C. Bose showed plants respond to stimuli.
+N Mosquito: egg → larva → pupa → adult. Do not let water stand.
+N Frog: spawn → embryo → tadpole → froglet → adult frog.
+Q Which is needed for a bean seed to germinate?|Water and air|Only sunlight|Only soil|Kerosene
+Q Touch-me-not folding its leaves shows…|Response to stimuli|Excretion|Reproduction|Germination
+Q Plants exchange gases through…|Stomata|Roots only|Flowers|Seeds
+Q Who invented the crescograph?|Jagadish Chandra Bose|C.V. Raman|Homi Bhabha|Anna Mani
+Q The young stage of a frog with a tail and gills is the…|Tadpole|Larva of mosquito|Pupa|Seedling
+Q Which mosquito stage comes after larva?|Pupa|Egg|Adult|Tadpole
+Q Too much water stops germination because it…|Blocks air|Adds heat|Removes soil|Gives light
+Q Why is kerosene sprayed on stagnant water?|It stops larvae from breathing|It feeds larvae|It cleans for drinking|It attracts frogs
+M Stimulus=A change that causes a reaction
+M Excretion=Removing waste
+M Germination=Seed sprouting into a plant
+M Spawn=Cluster of frog eggs
+M Stomata=Tiny pores on leaves
+M Crescograph=Bose's instrument
+O Life cycle of a mosquito: Egg > Larva > Pupa > Adult
+O Life cycle of a frog: Spawn > Embryo > Tadpole > Froglet > Adult frog
+O Life cycle of a bean plant: Seed > Germination > Leaves appear > Flowers appear > Pods with seeds
+S Living or non-living?: Living=Snail,Mango tree,Germinating seed,Mushroom ; Non-living=Car,Stone,Empty shell,Plastic doll
+T A car is living because it moves.|0
+T Plants also respire.|1
+T Shoots grow towards light.|1
+T All seeds need light to germinate.|0
+T Mosquito larvae come to the water surface to breathe.|1
+
+#6|11|Nature's Treasures|tree|
+N Air is about 78% nitrogen, 21% oxygen and 1% other gases. Moving air is wind.
+N Only a small part of Earth's water is easily usable fresh water. Save it and harvest rainwater.
+N Forests give homes and products; roots stop soil erosion. The Chipko movement protected trees.
+N Coal, petroleum and natural gas are fossil fuels formed over millions of years.
+N Renewable resources get replaced (sunlight, wind, forests). Non-renewable ones run out (coal, minerals).
+Q The largest part of air is…|Nitrogen|Oxygen|Carbon dioxide|Argon
+Q Which is a non-renewable resource?|Coal|Wind|Sunlight|Water
+Q Bawadi and Vav are traditional…|Step wells|Windmills|Solar cookers|Forests
+Q Which movement protected trees?|Chipko movement|Van Mahotsav ride|Green Revolution|Quit India
+Q World Water Day is on…|22 March|5 June|23 August|14 November
+Q Windmills are used to…|Generate electricity and pump water|Make soil|Cool water in pots|Produce coal
+Q Tree roots help to…|Prevent soil erosion|Make fossil fuels quickly|Increase pollution|Create wind
+Q The main source of energy on Earth is the…|Sun|Moon|Coal|Wind
+M Wind=Moving air
+M Fossil fuel=Formed from ancient organisms
+M Van Mahotsav=Tree planting festival
+M Solar panel=Sunlight to electricity
+M Rainwater harvesting=Storing rain for later
+M Mineral=Source of metals
+S Renewable or not?: Renewable=Sunlight,Wind,Forests,Flowing water ; Non-renewable=Coal,Petrol,Natural gas,Gold ore
+T Most of Earth's water is salty.|1
+T Soil forms in a few days.|0
+T Burning fossil fuels causes air pollution.|1
+T Forests can never be damaged by people.|0
+T Walking and cycling help save fuel.|1
+
+#6|12|Beyond Earth|planet|solar
+N Stars make their own light. Groups forming patterns are constellations; the IAU lists 88.
+N The Pole Star (Dhruva tara) stays in the north. The Big Dipper (Saptarishi) helps find it.
+N Planets in order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.
+N The Moon is Earth's natural satellite, about 3,84,000 km away, going round in about 27 days.
+N The asteroid belt lies between Mars and Jupiter. Comets grow tails near the Sun.
+Q The planet nearest to the Sun is…|Mercury|Venus|Earth|Mars
+Q The hottest planet is…|Venus|Mercury|Mars|Jupiter
+Q The brightest star in the night sky is…|Sirius|Pole Star|Aldebaran|Proxima
+Q The asteroid belt lies between…|Mars and Jupiter|Earth and Mars|Jupiter and Saturn|Venus and Earth
+Q Which constellation has three belt stars?|Orion|Taurus|Ursa Minor|Canis Major
+Q Halley's Comet appears about every…|76 years|1 year|10 years|500 years
+Q India's National Space Day is…|23 August|28 February|15 August|2 October
+Q Pluto is now called a…|Dwarf planet|Star|Moon|Comet
+M Constellation=Star pattern
+M Pole Star=Shows north
+M Red Planet=Mars
+M Comet=Icy body with a tail
+M Satellite=Goes around a planet
+M Sun=Nearest star
+O Planets from the Sun outwards: Mercury > Venus > Earth > Mars > Jupiter > Saturn > Uranus > Neptune
+S Inner or outer planet?: Inner (rocky)=Mercury,Venus,Earth,Mars ; Outer (giant)=Jupiter,Saturn,Uranus,Neptune
+T The Moon has a thick atmosphere and water lakes.|0
+T City lights make stars harder to see.|1
+T The Sun is a star.|1
+T The Pole Star is visible from the whole Southern Hemisphere.|0
+T Uranus needs a telescope to be seen well.|1
+#7|1|The Ever-Evolving World of Science|flask|
+N Science is a process of thinking and asking questions, not only facts.
+N Physics, chemistry, biology and earth science are connected.
+N Simple things, like a paper plane, have inspired big ideas.
+N Some changes can be reversed (melting ice); some cannot (ripening fruit).
+N Rotation of Earth and motion of the Moon explain day, night and eclipses.
+Q Science is best described as…|A way of exploring and questioning|A fixed list of facts|Lab work only|Only biology
+Q Which simple object inspired explorations of flight?|Paper plane|Spoon|Candle|Stone
+Q Which change can be reversed?|Melting of ice|Ripening of fruit|Burning of paper|Cooking an egg
+Q Different fields of science are…|Interconnected|Completely separate|Unrelated to daily life|Not needed
+Q What drives the water cycle?|Heat|Sound|Magnetism|Soil
+Q Day and night are explained mainly by…|Earth's rotation|Clouds|The stars moving Earth|Wind
+Q Which is a good scientific question?|Why does a haldi stain change colour with soap?|Which colour is best?|Is my pen nicer than yours?|Should I like mangoes?
+Q Scientists should be…|Creative and questioning|Afraid of mistakes|Silent|Sure without testing
+M Physics=Motion, light, heat
+M Chemistry=Substances and changes
+M Biology=Living things
+M Earth science=Planet, sky and seasons
+M Reversible=Can be undone
+M Irreversible=Cannot be undone
+S Which branch studies it?: Physics=Pendulum,Shadows,Electric circuit ; Chemistry=Rusting,Litmus test,Burning magnesium ; Biology=Digestion,Photosynthesis,Adolescence
+T Science is only about memorising.|0
+T Observing turmeric stains can lead to science ideas.|1
+T Ripening of fruit can be reversed by cooling.|0
+T Time can be measured using shadows.|1
+T Ideas in one field can help another.|1
+
+#7|2|Acids, Bases and Neutrals|beaker|ph
+N Indicators change colour (or smell) in acids and bases.
+N Acid turns blue litmus red. Base turns red litmus blue. Neutral changes neither.
+N Turmeric turns reddish-brown in base. Red rose extract: reddish in acid, green in base. Onion is an olfactory indicator.
+N Neutralisation: Acid + Base → Salt + Water + Heat.
+N Uses: baking soda for ant bites, lime for acidic soil, treating factory waste. Never taste or touch unknown chemicals.
+Q Lemon juice turns blue litmus…|Red|Green|Stays blue|White
+Q Litmus is obtained from…|Lichens|Rose petals|Turmeric|Onion
+Q Turmeric turns reddish-brown in…|A base|An acid|Pure water|Sugar solution
+Q Acid + base gives…|Salt and water|Only acid|Metal and oxygen|Sugar and gas
+Q Which is an olfactory indicator?|Onion|Litmus|Turmeric|Rose extract
+Q Ant sting contains…|Formic acid|Baking soda|Lime water|Common salt
+Q Very acidic soil is treated with…|Lime|Vinegar|Lemon juice|Sugar
+Q Neutralisation usually…|Releases heat|Absorbs all water|Makes metals|Stops all change
+M Indicator=Shows acid or base
+M Litmus=Dye from lichens
+M Neutralisation=Acid and base react
+M Sour=Taste of many acids
+M Slippery=Feel of many bases
+M Effluent=Factory waste liquid
+S Acid, base or neutral?: Acidic=Lemon juice,Vinegar,Amla juice,Curd ; Basic=Soap solution,Baking soda,Lime water ; Neutral=Salt solution,Sugar solution,Distilled water
+T All bitter things are bases.|0
+T Red rose extract turns green in a base.|1
+T Salt solution turns red litmus blue.|0
+T Neutralisation produces heat.|1
+T It is safe to taste chemicals to identify them.|0
+
+#7|3|Electricity: Circuits|bulb|circuit
+N A cell has a positive terminal (metal cap) and a negative terminal (flat disc).
+N Cells joined + to − form a battery.
+N Current flows only in a closed circuit. A switch opens or closes it.
+N An incandescent lamp glows because its filament gets hot. An LED glows only when connected the right way (long leg to +).
+N Conductors (copper, aluminium) let current pass. Insulators (plastic, rubber, wood) do not.
+Q A bulb glows only when the circuit is…|Closed|Open|Broken|Made of wood
+Q The metal cap of a cell is the…|Positive terminal|Negative terminal|Switch|Filament
+Q Which is an insulator?|Rubber|Copper|Aluminium|Iron
+Q The long leg of an LED goes to…|Positive|Negative|Either side|The switch only
+Q The part of a lamp that glows is the…|Filament|Glass|Metal case|Switch
+Q Two or more cells joined together make a…|Battery|Fuse|Lamp|Switch
+Q When a switch is OFF, the circuit is…|Open|Closed|A battery|A conductor
+Q Why are wires covered with plastic?|For safety, plastic is an insulator|To carry more current|To make them glow|To store charge
+M Cell=Source with + and − ends
+M Switch=Opens or closes circuit
+M Filament=Thin wire that glows
+M LED=Lamp without filament
+M Conductor=Current passes easily
+M Insulator=Blocks current
+S Conductor or insulator?: Conductor=Copper wire,Iron nail,Aluminium foil,Steel key ; Insulator=Rubber,Dry wood,Plastic scale,Glass rod
+T An LED has a filament.|0
+T Current flows from + through the lamp back to −.|1
+T A gap in the circuit stops the lamp.|1
+T In a battery, cells are joined + to +.|0
+T Electricity can be generated from wind and water.|1
+
+#7|4|Metals and Non-metals|anvil|
+N Metals are usually lustrous, malleable (sheets), ductile (wires), sonorous and good conductors.
+N Non-metals are usually dull, brittle and poor conductors.
+N Exceptions: mercury is a liquid metal; sodium is soft and stored in kerosene.
+N Iron rusts in air with moisture. Prevent by painting, oiling or galvanising.
+N Metal oxides like magnesium oxide are basic; sulphur dioxide in water is acidic.
+Q Beating a material into thin sheets is…|Malleability|Ductility|Sonority|Conductivity
+Q Drawing into wires is…|Ductility|Malleability|Lustre|Rusting
+Q Which metal is liquid at room temperature?|Mercury|Sodium|Iron|Gold
+Q Sodium is stored in…|Kerosene|Water|Open air|Vinegar
+Q Rusting of iron needs…|Both air and water|Only light|Only heat|Kerosene
+Q Coal when hammered will…|Break into pieces|Form a sheet|Ring like a bell|Stretch into wire
+Q Sulphur dioxide dissolved in water gives a solution that is…|Acidic|Basic|Neutral|Metallic
+Q Why do cooking pans have wooden handles?|Wood is a poor conductor of heat|Wood conducts heat well|Wood is shiny|Wood is ductile
+M Malleable=Can be beaten into sheets
+M Ductile=Can be drawn into wires
+M Sonorous=Rings when struck
+M Brittle=Breaks easily
+M Galvanising=Protects iron from rust
+M Rust=Reddish-brown deposit
+S Metal or non-metal?: Metal=Iron,Copper,Gold,Aluminium,Magnesium ; Non-metal=Sulphur,Oxygen,Carbon,Nitrogen,Iodine
+T All metals are hard solids.|0
+T Magnesium oxide is basic in nature.|1
+T Non-metals are not important for life.|0
+T Oiling helps prevent rusting.|1
+T Gold and silver are very malleable.|1
+
+#7|5|Physical and Chemical Changes|flame|
+N Physical change: shape, size or state changes; no new substance (melting, folding).
+N Chemical change: new substance forms (rusting, burning).
+N Lime water turns milky with carbon dioxide (calcium carbonate forms).
+N Combustion needs fuel, oxygen and heat (ignition temperature).
+N A candle shows both changes. Weathering and erosion are slow natural changes.
+Q Which is a physical change?|Crushing chalk|Rusting of iron|Burning paper|Curdling milk
+Q Which is a chemical change?|Burning magnesium ribbon|Melting ice|Cutting paper|Inflating a balloon
+Q Lime water turns milky due to…|Carbon dioxide|Oxygen|Nitrogen|Steam
+Q Vinegar + baking soda releases…|Carbon dioxide|Hydrogen only|Oxygen|Nitrogen
+Q Combustion needs fuel, heat and…|Oxygen|Water|Soil|Carbon dioxide
+Q The sure sign of a chemical change is…|A new substance|A change in size|A change in shape|A change in state
+Q When a candle burns, melting of wax is…|A physical change|A chemical change|Not a change|Rusting
+Q Breaking of rocks into soil over many years is…|Weathering|Combustion|Condensation|Galvanising
+M Combustion=Burning with oxygen
+M Rusting=Iron forms iron oxide
+M Magnesium oxide=Ash of burnt magnesium
+M Erosion=Soil moved to another place
+M Ignition temperature=Heat needed to start burning
+M Calcium carbonate=Makes lime water milky
+S Physical or chemical?: Physical=Melting ice,Folding paper,Chopping vegetables,Making dough balls ; Chemical=Rusting,Burning wood,Cooking food,Ripening fruit
+O Fire triangle story: Bring the fuel > Make sure air (oxygen) reaches it > Heat it to ignition temperature > It burns, giving heat and light
+T Popping corn can be reversed.|0
+T A physical change forms no new substance.|1
+T Decomposition can be both useful and harmful.|1
+T Rusting is a desirable change.|0
+T Freezing water is reversible.|1
+
+#7|6|Adolescence|growth|
+N Adolescence is the stage of growth from about 10 to 19 years.
+N Height and weight increase; voice, body hair and skin change. Timing differs from person to person, and that is normal.
+N Hormones bring these changes. Menstruation is a natural, healthy process.
+N Eat food rich in protein, iron and calcium, keep clean, and exercise.
+N Say NO to tobacco, alcohol and drugs. Use social media respectfully and ask trusted adults for help.
+Q Adolescence is usually between the ages of…|10 and 19|1 and 5|25 and 35|5 and 8
+Q Changes of adolescence are mainly triggered by…|Hormones|Vitamins only|Weather|Exercise only
+Q The bump seen in the throat of many boys is the…|Adam's apple|Tonsil|Wind sac|Food pipe
+Q Which mineral helps blood formation?|Iron|Iodine only|Fluorine|Sodium
+Q Menstruation is…|A natural, normal process|A disease|Something to be ashamed of|Caused by germs
+Q Different children growing at different times is…|Normal|A disease|Impossible|Always a problem
+Q If friends push you to try tobacco, you should…|Say no and seek help|Try once|Hide it|Join them
+Q Which is a healthy habit?|Regular sports or yoga|Skipping meals|Sleeping very little|Cyber bullying
+M Puberty=Body becomes capable of reproduction
+M Hormones=Chemical messengers
+M Adolescence=Stage between childhood and adulthood
+M Hygiene=Keeping clean
+M Calcium=Bone development
+M Privacy=Protect personal information
+S Healthy or harmful?: Healthy=Balanced diet,Daily bath,Outdoor play,Talking to a parent ; Harmful=Smoking,Alcohol,Cyber bullying,Believing myths
+T Pimples can appear because of oily skin.|1
+T Everyone changes at exactly the same age.|0
+T Exercise helps in managing stress.|1
+T Myths about menstruation should be corrected with science.|1
+T Tobacco is not addictive.|0
+
+#7|7|Heat Transfer in Nature|flame|heat
+N Conduction: heat passes particle to particle, mainly in solids. Metals conduct well; wood and air poorly.
+N Convection: warm liquid or gas rises and cool one sinks.
+N Radiation needs no medium: heat from the Sun. Dark clothes absorb more.
+N Sea breeze blows from sea to land by day; land breeze from land to sea by night.
+N Rain soaks in fastest through gravel, slowest through clay. Ladakh's ice stupas store water.
+Q Heat moving along a metal rod is…|Conduction|Convection|Radiation|Evaporation
+Q Heat from the Sun reaches Earth by…|Radiation|Conduction|Convection|Contact
+Q Water circulating in a heated pan shows…|Convection|Radiation only|Insulation|Condensation
+Q A breeze from sea to land during the day is…|Sea breeze|Land breeze|Cyclone|Monsoon
+Q Which soil lets water seep slowest?|Clay|Gravel|Sand|Pebbles
+Q Which is a good conductor?|Aluminium|Wood|Air|Clay
+Q Which clothes absorb more heat?|Dark|White|Light yellow|Shiny white
+Q Underground water stored in porous rock is in…|Aquifers|Glaciers|Stupas|Clouds
+M Conduction=Particle to particle
+M Convection=Warm fluid rises
+M Radiation=No medium needed
+M Insulator=Poor conductor
+M Infiltration=Water seeping into ground
+M Ice stupa=Cone of ice for spring water
+S Which mode of heat transfer?: Conduction=Spoon in hot tea,Iron pressing cloth,Pan base on a flame ; Convection=Sea breeze,Boiling water circulating,Hot air rising ; Radiation=Sunlight warming you,Warmth near a bonfire
+T In conduction the particles travel to the other end.|0
+T Radiation can travel through empty space.|1
+T Cool air sinks.|1
+T Gravel lets water seep quickly.|1
+T Wood is a good conductor of heat.|0
+
+#7|8|Time and Motion|clock|pendulum
+N Old timekeepers: sundial, water clock, hourglass, candle clock.
+N One full to-and-fro swing of a pendulum is an oscillation. Its time is the time period.
+N Time period depends on length, not on the mass of the bob.
+N Speed = distance ÷ time. SI unit m/s. Distance = speed × time.
+N Uniform motion: same speed along a straight line. Speedometer shows speed; odometer shows distance.
+Q SI unit of time is…|Second|Minute|Hour|Day
+Q A car covers 120 km in 2 hours. Its speed is…|60 km/h|240 km/h|120 km/h|30 km/h
+Q The time period of a pendulum depends on its…|Length|Mass of bob|Colour|Material of bob
+Q A sundial tells time using…|Shadows|Sand|Water|Gears
+Q Who built the first pendulum clock?|Christiaan Huygens|Galileo|Newton|Aryabhata
+Q An odometer measures…|Distance travelled|Speed|Temperature|Time period
+Q At 10 m/s for 30 s, distance is…|300 m|3 m|40 m|20 m
+Q A bus in city traffic shows…|Non-uniform motion|Uniform motion|No motion|Circular time
+M Bob=Weight of a pendulum
+M Time period=Time for one oscillation
+M Speedometer=Shows speed
+M Odometer=Shows distance
+M Ghatika-yantra=Ancient water clock
+M Hourglass=Falling sand
+S Uniform or non-uniform?: Uniform=Train at steady speed,Tip of an escalator step,Car held at 40 km/h on a straight road ; Non-uniform=Car in traffic,Ball rolling to a stop,Bus starting from a stop
+T A heavier bob swings with a longer time period.|0
+T Speed is distance divided by time.|1
+T Galileo studied the swing of pendulums.|1
+T km/h is a unit of speed.|1
+T An odometer shows the present speed.|0
+
+#7|9|Life Processes in Animals|heart|
+N Digestion path: mouth → oesophagus → stomach → small intestine → large intestine → anus.
+N Saliva starts breaking starch into sugar. Villi in the small intestine absorb food.
+N Cows ruminate. Birds grind food in the gizzard.
+N Oxygen and carbon dioxide are exchanged in alveoli of lungs. Respiration: glucose + oxygen → CO2 + water + energy.
+N Fish use gills; earthworms use skin; frogs use lungs and skin. Blood carries nutrients and gases.
+Q Digestion of starch begins in the…|Mouth|Stomach|Large intestine|Liver
+Q Villi are found in the…|Small intestine|Oesophagus|Lungs|Heart
+Q Bile is made by the…|Liver|Stomach|Kidney|Lung
+Q Fish breathe using…|Gills|Lungs|Skin only|Stomata
+Q The large intestine mainly absorbs…|Water and salts|Proteins|Oxygen|Starch
+Q Gas exchange in lungs happens in…|Alveoli|Villi|Gizzard|Rectum
+Q Food moves down the food pipe by…|Peristalsis|Rumination|Evaporation|Breathing
+Q Chewed rice gives little colour with iodine because…|Saliva broke down the starch|Teeth add colour|Rice has no starch|Iodine evaporated
+M Villi=Absorb digested food
+M Gizzard=Bird's grinding organ
+M Rumination=Chewing the cud
+M Alveoli=Tiny air sacs
+M Egestion=Removing undigested waste
+M Circulatory system=Heart, blood and vessels
+O Path of food: Mouth > Oesophagus > Stomach > Small intestine > Large intestine > Anus
+S How do they breathe?: Lungs=Humans,Crow,Lizard ; Gills=Fish,Young tadpole ; Skin=Earthworm,Frog under water
+T Breathing and respiration are exactly the same thing.|0
+T The stomach has acid that helps digestion.|1
+T We breathe out more oxygen than we breathe in.|0
+T Cows chew food again later.|1
+T Respiration releases energy.|1
+
+#7|10|Life Processes in Plants|leaf|
+N Photosynthesis: carbon dioxide + water → glucose + oxygen, using sunlight and chlorophyll.
+N Glucose is stored as starch; iodine tests for it.
+N Stomata are pores on leaves for gas exchange.
+N Xylem carries water and minerals up; phloem carries food to all parts.
+N Plants respire all the time in all parts, releasing energy.
+Q The green pigment that traps sunlight is…|Chlorophyll|Xylem|Phloem|Stomata
+Q Which gas is released in photosynthesis?|Oxygen|Carbon dioxide|Nitrogen|Hydrogen
+Q Water travels up a plant through…|Xylem|Phloem|Stomata|Petals
+Q Food made in leaves is carried by…|Phloem|Xylem|Roots|Stomata
+Q Why is a leaf boiled in alcohol before the iodine test?|To remove chlorophyll|To add starch|To water it|To kill roots
+Q A plant kept in the dark for 2 days gives an iodine test that is…|Negative (no blue-black)|Blue-black|Red|Green
+Q Which is NOT needed for photosynthesis?|Darkness|Sunlight|Water|Carbon dioxide
+Q Plants respire in…|All living parts|Only leaves|Only at night in roots|No parts
+M Chlorophyll=Green pigment
+M Stomata=Leaf pores
+M Xylem=Carries water
+M Phloem=Carries food
+M Starch=Stored food
+M Photosynthesis=Making food with light
+O Making food in a leaf: Roots absorb water > Xylem carries it to leaves > Stomata take in carbon dioxide > Chlorophyll traps sunlight > Glucose and oxygen are made
+S Photosynthesis: going in or coming out?: Needed=Sunlight,Water,Carbon dioxide,Chlorophyll ; Produced=Glucose,Oxygen
+T Plants eat food from the soil like animals do.|0
+T Bubbles from a water plant in sunlight show oxygen release.|1
+T Starch turns iodine blue-black.|1
+T Phloem carries only water.|0
+T Plants need both water and sunlight to grow well.|1
+
+#7|11|Light: Shadows and Reflections|sun|mirror
+N Luminous objects give their own light (Sun, bulb). The Moon is non-luminous.
+N Light travels in a straight line.
+N A shadow forms when an opaque object blocks light.
+N Plane mirror image: erect, same size, virtual, left–right reversed (so AMBULANCE is written reversed).
+N A pinhole camera gives an inverted image. A periscope uses two plane mirrors.
+Q Which is luminous?|Burning candle|Moon|Mirror|Book
+Q Light travels in…|A straight line|Circles|Zig-zags always|Only downwards
+Q A plane mirror image is…|Erect and same size|Inverted and small|Real and large|Upside down
+Q A pinhole camera image is…|Inverted|Erect|Laterally same|Not formed
+Q A periscope uses…|Two plane mirrors|Two lenses only|One prism of ice|A pinhole only
+Q Why is AMBULANCE written reversed?|Drivers read it correctly in rear-view mirrors|It looks stylish|Light bends it|To save paint
+Q Which material forms the darkest shadow?|Opaque|Transparent|Translucent|Clear glass
+Q A kaleidoscope makes patterns by…|Multiple reflections|Refraction in water|Shadows only|Electricity
+M Luminous=Gives its own light
+M Opaque=Light cannot pass
+M Translucent=Light passes partly
+M Periscope=See over obstacles
+M Virtual image=Cannot be caught on a screen
+M Reflection=Light bouncing off
+S Luminous or not?: Luminous=Sun,Lightning,Glowing bulb,Star,Flame ; Non-luminous=Moon,Mirror,Table,Planet Earth
+T The Moon produces its own light.|0
+T Light can bend around corners easily.|0
+T A plane mirror image can be caught on a screen.|0
+T Shadow size depends on the distance from the light source.|1
+T LEDs are energy efficient.|1
+
+#7|12|Earth, Moon and the Sun|orbit|eclipse
+N Earth rotates west to east once in 24 hours, giving day and night.
+N Earth revolves round the Sun in about 365 days 6 hours.
+N Seasons come from the tilted axis (about 23.5°) as Earth revolves.
+N Solar eclipse: Moon between Sun and Earth. Lunar eclipse: Earth between Sun and Moon.
+N Never look at a solar eclipse without proper protection. A lunar eclipse is safe to watch.
+Q Day and night are caused by Earth's…|Rotation|Revolution|Tilt only|Moon
+Q One revolution of Earth takes about…|365¼ days|24 hours|29 days|12 hours
+Q In a solar eclipse, what is in the middle?|Moon|Earth|Sun|Mars
+Q In a lunar eclipse, what is in the middle?|Earth|Moon|Sun|Venus
+Q Earth's axis is tilted by about…|23.5°|0°|90°|45°
+Q When the North has summer, the South has…|Winter|Summer|Spring only|No Sun
+Q Earth rotates from…|West to East|East to West|North to South|South to North
+Q Which is safe to see with bare eyes?|Lunar eclipse|Solar eclipse|The midday Sun|Sun through binoculars
+M Rotation=Spin on own axis
+M Revolution=Going around the Sun
+M Equinox=Day and night almost equal
+M Axis=Imaginary line of spin
+M Solar eclipse=Moon hides the Sun
+M Lunar eclipse=Earth's shadow on Moon
+S Caused by rotation or revolution?: Rotation=Sunrise and sunset,Day and night,Stars moving across one night ; Revolution=Seasons,Different constellations in different months,One year
+T The Sun goes around the Earth daily.|0
+T A totally eclipsed Moon often looks red.|1
+T Equinoxes occur around 21 March and 23 September.|1
+T The Moon is bigger than the Sun.|0
+T In June the Northern Hemisphere tilts towards the Sun.|1
+#8|1|The Investigative World of Science|lens|
+N Investigate: ask a focused question, design an experiment, observe, explain.
+N Change only one thing at a time to get a fair result.
+N What you change and what you observe are the variables.
+N Record everything, then ask new questions.
+N Your kitchen can be a lab: what makes a puri puff up?
+Q To get a clear result, how many factors should you change at a time?|One|All|Three|None
+Q In the puri experiment, "whether it puffs up" is something you…|Observe|Change|Control|Ignore
+Q In the puri experiment, oil temperature is something you can…|Change|Only guess|Never measure|Eat
+Q After results, a good scientist…|Asks new questions|Stops forever|Hides the data|Changes the results
+Q The first step is to…|Ask a clear question|Write a conclusion|Publish a book|Buy a microscope
+Q Grounded knowledge comes from…|Careful real-world observation|Rumours|Dreams only|Guessing marks
+Q To test oil temperature, dough pieces should be…|Same size and thickness|All different|Very random|Removed
+Q Science in Grade 8 focuses on…|Learning how to find new facts|Memorising old facts|Avoiding experiments|Only reading
+M Variable=A factor that can differ
+M Control=Keep other things same
+M Observation=What you see, smell, hear
+M Investigation=Step-by-step search for answers
+M Conclusion=What the results tell
+M Creativity=Exploring new ideas
+O Investigate like a scientist: Ask a clear question > Identify the variables > Change one thing only > Record observations > Ask new questions
+S Puri experiment: change or observe?: You change=Dough thickness,Type of flour,Oil temperature ; You observe=Whether it puffs,Time taken,Thickness of puffed puri
+T A formal laboratory is needed for every investigation.|0
+T Notes should be kept during experiments.|1
+T Changing many things at once gives clearer results.|0
+T Everyday events can be scientifically interesting.|1
+T Experiments often raise more questions.|1
+
+#8|2|The Invisible Living World|microbe|cell
+N Hooke (1665) saw "cells" in cork. Leeuwenhoek first saw bacteria.
+N Cell: membrane, cytoplasm, nucleus. Plant cells also have a cell wall and chloroplasts.
+N Cells → tissues → organs → organ systems → organism.
+N Microbes: bacteria, fungi, protozoa, algae. Viruses are acellular and multiply only inside host cells.
+N Helpful: Lactobacillus (curd), yeast (bread), Rhizobium (nitrogen), decomposers. Some spoil food or cause disease.
+Q Who is called the Father of Microbiology?|Antonie van Leeuwenhoek|Robert Hooke|Newton|Darwin
+Q The control centre of a cell is the…|Nucleus|Cell membrane|Cytoplasm|Vacuole
+Q Which is found in plant cells but not animal cells?|Cell wall|Nucleus|Cytoplasm|Cell membrane
+Q Curd is formed by…|Lactobacillus|Yeast|Rhizobium|Virus
+Q Which fixes nitrogen in legume roots?|Rhizobium|Amoeba|Yeast|Spirulina
+Q Dough rises because yeast releases…|Carbon dioxide|Oxygen|Nitrogen|Hydrogen
+Q A group of similar cells working together is a…|Tissue|Organ|Organism|Nucleus
+Q Which can reproduce only inside a living host?|Virus|Bacterium|Fungus|Alga
+M Nucleus=Controls the cell
+M Cytoplasm=Jelly-like filling
+M Chloroplast=Site of photosynthesis
+M Yeast=Fungus used in baking
+M Amoeba=Single-celled organism
+M Decomposer=Turns dead matter into manure
+O Levels of organisation: Cell > Tissue > Organ > Organ system > Organism
+S Helpful or harmful?: Helpful=Curd formation,Bread rising,Nitrogen fixing,Making manure ; Harmful=Food spoilage,Typhoid germ,Flu virus,Crop disease
+S Unicellular or multicellular?: Unicellular=Bacteria,Amoeba,Yeast ; Multicellular=Mushroom,Mango tree,Human
+T Bacteria can be seen with the naked eye easily.|0
+T Microalgae release a lot of Earth's oxygen.|1
+T Animal cells have chloroplasts.|0
+T A nerve cell is long and branched.|1
+T Robert Hooke named cells after seeing cork.|1
+
+#8|3|Health and Disease|shield|
+N Health is complete physical, mental and social well-being (WHO).
+N Stay healthy: balanced diet, activity, sleep, managing stress, no tobacco or drugs, clean surroundings.
+N Symptoms are felt (pain, tiredness). Signs can be seen or measured (fever, rash, high BP).
+N Communicable diseases spread and are caused by pathogens (flu, chickenpox, typhoid, COVID-19).
+N Non-communicable diseases do not spread (diabetes, asthma, cancer, heart disease). Vaccines help protect against many infections.
+Q Health according to WHO includes physical, mental and…|Social well-being|Money|Height|Marks
+Q Disease-causing organisms are called…|Pathogens|Producers|Vitamins|Vaccines
+Q Which is non-communicable?|Diabetes|Flu|Chickenpox|Typhoid
+Q Which spreads from person to person?|Chickenpox|Asthma|Diabetes|Heart disease
+Q Which is a sign that can be measured?|Fever|Feeling tired|Feeling pain|Feeling sad
+Q Coughing and sneezing spread germs through…|Air|Sunlight|Sound only|Soil only
+Q Which helps manage stress?|Yoga and breathing exercises|Staying up all night|Smoking|Skipping meals
+Q Vaccines mainly help to…|Prevent certain infections|Increase height|Replace food|Cure all diseases
+M Symptom=What a person feels
+M Sign=What others can see or measure
+M Pathogen=Germ that causes disease
+M Communicable=Can spread
+M NCD=Does not spread
+M Vaccine=Prepares body to fight a disease
+S Does it spread?: Communicable=Flu,Chickenpox,Typhoid,COVID-19 ; Non-communicable=Diabetes,Asthma,Cancer,Heart disease
+T Health means only not being sick.|0
+T Flies and mosquitoes can spread disease.|1
+T Diabetes spreads by shaking hands.|0
+T Good sleep helps the body recover.|1
+T Air pollution can cause breathing problems.|1
+
+#8|4|Electricity: Magnetic and Heating Effects|coil|emag
+N Current in a wire makes a magnetic field (Oersted, 1820).
+N Electromagnet: coil on an iron core; magnetic only while current flows.
+N Stronger with more turns, more current and an iron core. Reverse current to swap poles.
+N Heating effect: resistance turns electric energy into heat (nichrome coils in irons, geysers).
+N Cells make current by chemical reactions. Dry cells are single-use; Li-ion cells recharge.
+Q Who found that current produces a magnetic effect?|Oersted|Newton|Hooke|Volta only
+Q Which makes an electromagnet stronger?|More turns of wire|Fewer turns|Removing the core|Switching off
+Q Heating elements are often made of…|Nichrome|Copper|Plastic|Glass
+Q An electromagnet's poles are reversed by…|Reversing the current|Painting it|Cooling it|Adding paper
+Q Which uses the heating effect?|Electric iron|Electric bell|Loudspeaker|Scrapyard crane
+Q Which battery is common in phones?|Lithium-ion|Dry cell only|Voltaic jar|Solar rock
+Q A dry cell's electrolyte is a…|Moist paste|Flowing water|Gas|Metal bar
+Q When current is switched off, an electromagnet…|Loses its magnetism|Gets stronger|Stays forever|Turns into copper
+M Electromagnet=Temporary magnet
+M Nichrome=High resistance wire
+M Electrolyte=Chemical in a cell
+M Electrode=Metal plate of a cell
+M Resistance=Opposes current
+M Rechargeable=Can be used again
+S Which effect is used?: Magnetic=Electric bell,Motor,Loudspeaker,Lifting crane ; Heating=Iron,Geyser,Room heater,Electric kettle
+T A compass needle can deflect near a current-carrying wire.|1
+T A longer flow of current produces less heat.|0
+T Rechargeable batteries last forever.|0
+T An iron core makes a coil magnet stronger.|1
+T A voltaic cell uses two different metals.|1
+
+#8|5|Exploring Forces|push|
+N Force is a push or a pull. SI unit: newton (N).
+N Force can start, stop, speed up, turn or reshape an object.
+N Contact forces: muscular, friction. Non-contact: magnetic, electrostatic, gravity.
+N Mass (kg) is constant; weight (N) is gravity's pull and changes with place.
+N Liquids push up (buoyant force). An object sinks if its weight is more than that push.
+Q SI unit of force is…|Newton|Pascal|Kilogram|Joule
+Q Which is a non-contact force?|Gravity|Friction|Muscular push|A bat hitting a ball
+Q Friction acts…|Opposite to motion|Along the motion|Only upward|Only on liquids
+Q A spring balance measures…|Weight|Volume|Temperature|Speed
+Q On the Moon your mass is…|The same|Zero|Double|One-sixth
+Q Upward force by a liquid is called…|Buoyant force|Friction|Magnetic force|Muscular force
+Q A rubbed plastic scale attracts paper bits by…|Electrostatic force|Gravity|Friction only|Buoyancy
+Q Friction is greater on…|Rough surfaces|Smooth surfaces|No surface|Ice
+M Push or pull=Force
+M Friction=Slows moving things
+M Gravity=Earth's pull
+M Mass=Amount of matter
+M Weight=Force of gravity on mass
+M Upthrust=Buoyant force
+S Contact or non-contact?: Contact=Kicking a ball,Friction on a road,Lifting a bag,Bullock pulling a cart ; Non-contact=Magnet and pin,Falling coconut,Charged comb and paper
+T Force can change the mass of an object.|0
+T Like charges repel.|1
+T A force needs at least two objects interacting.|1
+T Weight is measured in newtons.|1
+T Gravity can push objects away from Earth.|0
+
+#8|6|Pressure, Winds and Cyclones|cyclone|pressure
+N Pressure = force ÷ area. SI unit: pascal (N/m²). Smaller area, more pressure.
+N Liquid pressure grows with depth, so dam bases are broad.
+N Air moves from high pressure to low pressure: that is wind. Fast wind lowers pressure.
+N Clouds build charges; lightning is a huge discharge. Stay indoors or in a car; avoid tall objects.
+N Cyclones form over warm seas; the calm low-pressure centre is the eye.
+Q Pressure equals…|Force ÷ Area|Force × Area|Area ÷ Force|Mass × Speed
+Q SI unit of pressure is…|Pascal|Newton|Joule|Watt
+Q Wind blows from…|High to low pressure|Low to high pressure|Cold to nowhere|East always
+Q Why is a dam broader at the base?|Water pressure is more at depth|To look nice|Air is heavier there|To stop fish
+Q The calm centre of a cyclone is the…|Eye|Core wall|Storm surge|Crest
+Q What protects buildings from lightning?|Lightning conductor|Glass windows|Wide roof|Water tank
+Q Bags with broad straps are comfortable because…|Pressure is less|Force disappears|Weight is less|Pressure is more
+Q Roofs blow off in storms because fast wind above…|Lowers the pressure|Raises the pressure|Adds weight|Stops the air
+M Pascal=Unit of pressure
+M Atmosphere=Envelope of air
+M Thunder=Sound from heated air
+M Cyclone=Large rotating storm
+M Storm surge=Wall of sea water
+M IMD=Tracks weather in India
+O How a cyclone forms: Warm moist air rises over the sea > A low pressure area forms > Vapour condenses and releases heat > Surrounding air rushes in > Earth's rotation makes it spin
+S More pressure or less?: More pressure=Sharp knife,Pointed nail,Narrow bag strap ; Less pressure=Broad bag strap,Wide tractor tyre,Flat camel foot
+T Air exerts pressure in all directions.|1
+T Under a tall tree is a safe place in a thunderstorm.|0
+T Liquids press on the sides of containers.|1
+T A large pressure difference can cause strong winds.|1
+T Cyclones form over cold deserts.|0
+
+#8|7|Particulate Nature of Matter|atoms|states
+N All matter is made of very tiny particles with spaces between them.
+N Particles attract each other and keep moving.
+N Solids: tightly packed, vibrate. Liquids: slide past each other. Gases: far apart, free.
+N Heating speeds particles up: solid melts, liquid boils.
+N Mixing of particles on their own is diffusion, faster when hot. Gases compress easily.
+Q Particles are most tightly packed in…|Solids|Liquids|Gases|All equally
+Q Interparticle attraction is weakest in…|Gases|Solids|Liquids|Ice
+Q Which can be compressed easily?|Gas|Solid|Liquid|Iron
+Q Smell of incense spreads because of…|Diffusion|Freezing|Melting|Magnetism
+Q Ink spreads faster in hot water because particles…|Move faster|Become bigger|Stop moving|Attract more
+Q Sugar dissolves without raising water level much because…|Particles fit into spaces|Sugar vanishes|Water shrinks to nothing|Sugar is a gas
+Q Liquids have a fixed…|Volume|Shape|Neither|Position of particles
+Q Liquids and gases together are called…|Fluids|Solids|Crystals|Alloys
+M Melting point=Solid turns liquid
+M Boiling point=Liquid boils to gas
+M Diffusion=Particles intermix
+M Fluid=Can flow
+M Compressible=Can be squeezed
+M Vibrate=Move about a fixed place
+S Which state?: Solid=Chalk,Iron rod,Ice cube ; Liquid=Milk,Oil,Water ; Gas=Oxygen,Steam,Air
+T Particles of a solid do not move at all.|0
+T There are spaces between particles.|1
+T Gases have a fixed shape.|0
+T Evaporation happens at the surface below boiling point.|1
+T Particles can be seen with a school microscope.|0
+
+#8|8|Elements, Compounds and Mixtures|atoms|
+N Mixture: substances mixed physically; each keeps its properties.
+N Uniform (sugar water, air, brass) or non-uniform (sprout salad).
+N Pure substance: one kind of particle: element or compound.
+N Element cannot be broken down chemically. Compound: elements combined in a fixed ratio with new properties.
+N Minerals are natural solids; most are compounds, some are native elements like gold.
+Q Which is an element?|Oxygen|Water|Air|Brass
+Q Which is a compound?|Water|Gold|Air|Sprout salad
+Q Which is a uniform mixture?|Sugar solution|Sprout salad|Sand and stones|Poha with peanuts
+Q Water can be split into hydrogen and oxygen by…|Passing electricity|Filtering|Sieving|Handpicking
+Q Brass and steel are…|Alloys|Elements|Compounds|Minerals only
+Q Components of a mixture…|Keep their own properties|Always react|Are in fixed ratio|Cannot be separated
+Q Milk is scientifically a…|Mixture|Element|Compound|Mineral
+Q Which is a metalloid?|Silicon|Iron|Carbon|Oxygen
+M Element=Simplest pure substance
+M Compound=Elements chemically joined
+M Alloy=Uniform mix with metals
+M Atom=Particle of an element
+M Mineral=Natural solid with fixed makeup
+M Mixture=Physically mixed substances
+S Element, compound or mixture?: Element=Iron,Gold,Oxygen,Carbon ; Compound=Water,Common salt,Carbon dioxide ; Mixture=Air,Brass,Milk,Sugar water
+T Air is a compound.|0
+T A compound has properties different from its elements.|1
+T Sugar in water can be seen separately in the solution.|0
+T Gold can occur as a native mineral.|1
+T Elements in a compound can be separated by a sieve.|0
+
+#8|9|Solutes, Solvents and Solutions|beaker|density
+N Solution = solute + solvent, mixed uniformly. In air, nitrogen is the solvent.
+N Saturated: no more solute dissolves at that temperature.
+N Heating usually dissolves more solid but less gas.
+N Density = mass ÷ volume. Units kg/m³ or g/cm³.
+N Less dense things float. Ice is less dense than water. Irregular volume is found by water displacement.
+Q In sugar water, sugar is the…|Solute|Solvent|Solution|Sediment
+Q A solution that can dissolve no more is…|Saturated|Unsaturated|Dilute|Pure
+Q Density equals…|Mass ÷ Volume|Volume ÷ Mass|Mass × Volume|Force ÷ Area
+Q Cold water holds ___ dissolved oxygen than warm water.|More|Less|No|Exactly the same
+Q Ice floats because it is…|Less dense than water|More dense than water|A gas|Magnetic
+Q Volume of a stone is found by…|Water displacement|A spring balance|A thermometer|A ruler only
+Q A cuboid 2 × 3 × 4 cm has volume…|24 cm³|9 cm³|12 cm³|48 cm³
+Q The main solvent in air is…|Nitrogen|Oxygen|Argon|Carbon dioxide
+M Solute=Gets dissolved
+M Solvent=Does the dissolving
+M Saturated=Cannot take more solute
+M Dilute=Little solute
+M Concentrated=Lots of solute
+M Density=Mass per unit volume
+S Float or sink in water?: Floats=Wooden log,Cooking oil,Ice cube,Cork ; Sinks=Iron rod,Stone,Coin,Glass marble
+T Gases dissolve better when water is hot.|0
+T Heating a solid generally lowers its density.|1
+T Compressing a gas increases its density.|1
+T Air is a gaseous solution.|1
+T Solubility does not depend on temperature.|0
+
+#8|10|Light: Mirrors and Lenses|lensbi|optics
+N Concave mirror curves in and converges light. Convex mirror bulges out and diverges it.
+N Convex mirror: always erect, small image and wide view (vehicle side mirrors).
+N Laws of reflection: angle i = angle r; rays and normal lie in one plane.
+N Convex lens (thick middle) converges. Concave lens (thin middle) diverges.
+N Near objects look enlarged in a concave mirror or convex lens (dentist, magnifying glass).
+Q Side mirrors of vehicles are…|Convex|Concave|Plane glass lens|Concave lens
+Q A dentist uses a…|Concave mirror|Convex mirror|Concave lens|Plane glass
+Q If the angle of incidence is 35°, angle of reflection is…|35°|55°|70°|0°
+Q A magnifying glass is a…|Convex lens|Concave lens|Convex mirror|Plane mirror
+Q A lens thinner in the middle is…|Concave|Convex|Plane|Cylindrical mirror
+Q Angles of reflection are measured from the…|Normal|Mirror surface|Ground|Lens edge
+Q Solar concentrators use…|Concave mirrors|Convex mirrors|Concave lenses|Plane paper
+Q The human eye has a…|Convex lens|Concave mirror|Convex mirror|Concave lens
+M Concave mirror=Curves inward
+M Convex mirror=Bulges outward
+M Converge=Rays meet
+M Diverge=Rays spread
+M Normal=Line at 90° to surface
+M Incident ray=Ray that strikes
+S Where is it used?: Concave mirror=Torch reflector,Dentist's mirror,Headlight,Reflecting telescope ; Convex mirror=Vehicle side mirror,Road bend mirror,Shop security mirror
+T A concave lens always gives an erect, small image.|1
+T A convex mirror can give a very large image.|0
+T Laws of reflection apply to curved mirrors too.|1
+T Light passes through a lens.|1
+T A far object in a concave mirror can appear inverted.|1
+
+#8|11|Keeping Time with the Skies|moon|moon
+N Moon phases happen because we see different amounts of its sunlit half, not Earth's shadow.
+N Amavasya = new moon; Purnima = full moon. Shukla Paksha waxes; Krishna Paksha wanes.
+N Day: Earth's rotation (24 h). Month: Moon's cycle (~29.5 days). Year: revolution (~365¼ days).
+N Lunar year ≈ 354 days. Luni-solar calendars add an Adhika Maasa. A leap year adds 29 February.
+N ISRO missions: Chandrayaan (Moon), Mangalyaan (Mars), Aditya-L1 (Sun).
+Q Moon phases are caused by…|Seeing different parts of its sunlit half|Earth's shadow|Clouds|The Moon's own light
+Q The Full Moon is called…|Purnima|Amavasya|Ashtami|Ekadashi
+Q The cycle of phases takes about…|29.5 days|7 days|365 days|24 hours
+Q The period when the bright part grows is…|Shukla Paksha|Krishna Paksha|Adhika Maasa|Equinox
+Q The Moon rises later each day by about…|50 minutes|5 hours|1 minute|12 hours
+Q The extra month in luni-solar calendars is…|Adhika Maasa|Leap day|Purnima|Chaitra only
+Q Which mission studies the Sun?|Aditya-L1|Mangalyaan|Chandrayaan|Aryabhata
+Q India's National Calendar normally begins on…|22 March|1 January|15 August|26 January
+M Purnima=Full moon
+M Amavasya=New moon
+M Waxing=Bright part growing
+M Waning=Bright part shrinking
+M Leap year=Has 29 February
+M ISRO=India's space agency
+O Moon phases from new moon: New moon > Waxing crescent > First quarter > Waxing gibbous > Full moon > Waning gibbous > Last quarter > Waning crescent
+S Natural or artificial?: Natural=Moon,Earth,Sun ; Artificial=Weather satellite,Chandrayaan orbiter,Communication satellite,Aditya-L1
+T Half of the Moon is always lit by the Sun, except during eclipses.|1
+T The Gregorian calendar is a lunar calendar.|0
+T Diwali falls on a new moon.|1
+T Holi falls on a full moon.|1
+T A lunar year is longer than a solar year.|0
+
+#8|12|How Nature Works in Harmony|web|food
+N Ecosystem = living (biotic) + non-living (abiotic) things interacting.
+N Organism → population (same species) → community → ecosystem.
+N Producers make food; consumers eat; decomposers recycle.
+N Food chains join into food webs. Removing one member affects others.
+N Mutualism (both gain), commensalism (one gains, other unaffected), parasitism (one gains, other harmed).
+Q Which is abiotic?|Water temperature|Fish|Algae|Frog
+Q All fish of one kind in a pond form a…|Population|Community|Food web|Habitat
+Q Green plants are…|Producers|Consumers|Decomposers|Parasites
+Q Bee and flower show…|Mutualism|Parasitism|Commensalism|Predation
+Q A tick on a dog is…|Parasitism|Mutualism|Commensalism|Photosynthesis
+Q An orchid growing on a tree branch shows…|Commensalism|Parasitism|Mutualism|Decomposition
+Q In Grass → Grasshopper → Frog → Snake, the first trophic level is…|Grass|Frog|Snake|Grasshopper
+Q An animal eating both plants and animals is…|Omnivore|Herbivore|Carnivore|Producer
+M Habitat=Natural home
+M Producer=Makes its own food
+M Herbivore=Eats only plants
+M Carnivore=Eats only animals
+M Decomposer=Recycles nutrients
+M Food web=Many linked chains
+O A food chain: Grass > Grasshopper > Frog > Snake
+S Who eats what?: Herbivore=Deer,Rabbit,Cow ; Carnivore=Tiger,Snake,Lion ; Omnivore=Fox,Crow,Bear ; Decomposer=Fungi,Soil bacteria
+T Decomposers return nutrients to soil.|1
+T A community has only one species.|0
+T Overfishing can disturb an ecosystem.|1
+T Sunlight is a biotic component.|0
+T A single tree can be an ecosystem.|1
+
+#8|13|Earth, a Unique Life-sustaining Planet|earth|
+N Earth is in the habitable zone, where water stays liquid. Its gravity holds an atmosphere.
+N The ozone layer blocks UV; the magnetic field deflects solar wind.
+N Spheres: atmosphere (air), hydrosphere (water, ~70% of surface), geosphere (land), biosphere (life).
+N Asexual reproduction: one parent. Sexual: gametes fuse to form a zygote. Genes pass on traits.
+N Triple crisis: climate change, biodiversity loss, pollution. Reduce, reuse, repair, recycle.
+Q The region around a star where water can be liquid is the…|Habitable zone|Asteroid belt|Ozone layer|Biosphere
+Q Which layer blocks harmful UV rays?|Ozone|Crust|Core|Hydrosphere
+Q Water on Earth forms the…|Hydrosphere|Geosphere|Atmosphere|Biosphere
+Q Fusion of male and female gametes is…|Fertilisation|Germination|Vegetative propagation|Division
+Q Growing a potato from an "eye" is…|Asexual reproduction|Sexual reproduction|Fertilisation|Pollination
+Q Which is part of the triple planetary crisis?|Climate change|Eclipses|Tides|Rotation
+Q If Earth were an apple, the crust would be like its…|Skin|Core|Seeds|Whole pulp
+Q Which is renewable energy?|Solar|Coal|Petrol|Diesel
+M Atmosphere=Air
+M Geosphere=Land and rocks
+M Biosphere=All living things
+M Zygote=Cell formed at fertilisation
+M Genes=Carry instructions from parents
+M Gametes=Reproductive cells
+S Which sphere?: Atmosphere=Oxygen,Carbon dioxide ; Hydrosphere=Ocean,River,Glacier ; Geosphere=Rocks,Soil,Minerals ; Biosphere=Trees,Birds,Microbes
+T Mars has stronger gravity than Earth.|0
+T Offspring from one parent are copies of it.|1
+T Sexual reproduction creates variation.|1
+T Deforestation can affect climate and soil.|1
+T Earth's magnetic field protects against solar wind.|1
+</script>
+<script>
+"use strict";
+/* ---------- data ---------- */
+const CH={6:[],7:[],8:[]};
+document.getElementById('data').textContent.split('\n').forEach(l=>{
+  if(!l.trim())return;
+  if(l[0]==='#'){const[c,n,t,icon,lab]=l.slice(1).split('|');CH[c].push(cur={c:+c,n:+n,t,icon,lab,N:[],Q:[],M:[],S:[],O:[],T:[]});return}
+  const k=l[0],v=l.slice(2);
+  if(k==='N')cur.N.push(v);
+  else if(k==='Q'){const p=v.split('|');cur.Q.push({q:p[0],a:p[1],o:p.slice(1)})}
+  else if(k==='M')cur.M.push(v.split('='));
+  else if(k==='T'){const p=v.split('|');cur.T.push({q:p[0],a:p[1]==='1'})}
+  else if(k==='O'){const i=v.indexOf(': ');cur.O.push({t:v.slice(0,i),s:v.slice(i+2).split(' > ')})}
+  else if(k==='S'){const i=v.indexOf(': ');cur.S.push({t:v.slice(0,i),b:v.slice(i+2).split(' ; ').map(x=>{const[n,it]=x.split('=');return{n,it:it.split(',')}})})}
+});
+var cur;
+
+/* ---------- helpers ---------- */
+const $=(s,r=document)=>r.querySelector(s);
+function el(tag,attr={},...kids){const e=document.createElement(tag);for(const k in attr){const v=attr[k];if(k.startsWith('on'))e[k]=v;else if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(v!==false&&v!=null)e.setAttribute(k,v)}
+  kids.flat().forEach(x=>x!=null&&x!==false&&e.append(x));return e}
+const btn=(t,f,c='')=>el('button',{type:'button',class:'btn '+c,onclick:f},t);
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let life=[];
+const later=(f,ms)=>{const t=setTimeout(f,ms);life.push(()=>clearTimeout(t))};
+const every=(f,ms)=>{const t=setInterval(f,ms);life.push(()=>clearInterval(t));return()=>clearInterval(t)};
+const onKey=f=>{addEventListener('keydown',f);life.push(()=>removeEventListener('keydown',f))};
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let stars=store.get('sq-stars',{}), sound=store.get('sq-sound',true), AC;
+function beep(ok){if(!sound)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();(ok?[523,784]:[220,150]).forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+i*.09;o.frequency.value=f;o.type=ok?'triangle':'sawtooth';g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.18);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+.2)})}catch(e){}}
+function toast(m){$('#toast')?.remove();const t=el('div',{id:'toast',role:'status'},m);document.body.append(t);setTimeout(()=>t.remove(),2600)}
+function confetti(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=el('canvas',{style:'position:fixed;inset:0;pointer-events:none;z-index:30;width:100%;height:100%'});document.body.append(c);c.width=innerWidth;c.height=innerHeight;const g=c.getContext('2d');
+  const P=Array.from({length:120},(_,i)=>({x:c.width/2,y:c.height*.4,vx:(Math.random()-.5)*14,vy:-Math.random()*12,h:i*37%360}));let n=0;
+  (function f(){g.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.35;g.fillStyle=`hsl(${p.h} 90% 60%)`;g.fillRect(p.x,p.y,8,5)});if(++n<90)requestAnimationFrame(f);else c.remove()})()}
+
+/* ---------- icons (64x64) ---------- */
+const I={
+flask:'<path d="M24 8h16M28 8v18L14 52q-2 4 3 4h30q5 0 3-4L36 26V8"/><path class="f" d="M20 44h24l6 9H14z"/>',
+leaf:'<path class="f" d="M52 10C24 12 10 28 16 48c22 4 38-10 36-38z"/><path d="M12 56C22 40 32 30 44 20"/>',
+plate:'<circle cx="34" cy="34" r="20"/><circle class="f" cx="34" cy="34" r="10"/><path d="M8 10v16q4 4 8 0V10M12 10v46"/>',
+magnet:'<path d="M14 10v24a18 18 0 0036 0V10H38v24a6 6 0 01-12 0V10z"/><path class="f" d="M14 10h12v10H14zM38 10h12v10H38z"/>',
+ruler:'<path class="f" d="M6 40L40 6l18 18-34 34z"/><path d="M15 39l6 6M24 30l4 4M31 23l6 6M40 14l4 4"/>',
+cube:'<path class="f" d="M32 8l22 12-22 12-22-12z"/><path d="M10 20v24l22 12 22-12V20M32 32v24"/>',
+thermo:'<path d="M26 40V12a6 6 0 0112 0v28a12 12 0 11-12 0z"/><circle class="f" cx="32" cy="49" r="7"/><path d="M32 46V22M42 16h8M42 26h8"/>',
+drop:'<path class="f" d="M32 6C22 22 14 30 14 40a18 18 0 0036 0c0-10-8-18-18-34z"/><path d="M22 42q2 9 10 9"/>',
+sieve:'<path d="M8 20h48L46 40H18z"/><path class="f" d="M18 26h4v4h-4zM30 26h4v4h-4zM42 26h4v4h-4z"/><path d="M26 46v6M34 44v12M42 46v6"/>',
+sprout:'<path d="M32 56V28M16 56h32"/><path class="f" d="M32 32C14 34 10 22 10 14c16 0 22 8 22 18zM32 28c0-14 8-20 22-20 0 14-8 22-22 20z"/>',
+tree:'<path class="f" d="M32 6l18 22H40l12 16H12l12-16H14z"/><path d="M32 44v14"/>',
+planet:'<circle class="f" cx="32" cy="32" r="15"/><ellipse cx="32" cy="32" rx="29" ry="9" transform="rotate(-20 32 32)"/><path d="M52 10l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/>',
+beaker:'<path d="M16 10h32M20 10v42q0 4 4 4h16q4 0 4-4V10"/><path class="f" d="M20 34q6-4 12 0t12 0v18q0 4-4 4H24q-4 0-4-4z"/>',
+bulb:'<path class="f" d="M32 6a17 17 0 00-9 31v7h18v-7A17 17 0 0032 6z"/><path d="M24 50h16M27 56h10M28 30l4 6 4-6"/>',
+anvil:'<path class="f" d="M8 18h38q10 0 12-4v6q-6 12-20 12v8l8 12H18l8-12v-8Q12 32 8 18z"/><path d="M14 56h36"/>',
+flame:'<path class="f" d="M32 6c4 14 18 18 18 33a18 18 0 01-36 0c0-10 8-14 9-23 6 4 7 9 7 12 5-5 5-13 2-22z"/>',
+growth:'<circle class="f" cx="18" cy="24" r="6"/><path d="M18 30v16l-6 10M18 46l6 10M8 38l10-6 10 6"/><circle class="f" cx="46" cy="14" r="7"/><path d="M46 21v20l-7 15M46 41l7 15M34 34l12-10 12 10"/>',
+clock:'<circle cx="32" cy="34" r="22"/><path d="M32 20v14l10 8M24 6h16"/><circle class="f" cx="32" cy="34" r="4"/>',
+heart:'<path class="f" d="M32 54C6 36 6 24 12 16s16-6 20 4c4-10 14-12 20-4s6 20-20 38z"/><path d="M8 32h14l5-9 8 18 5-9h16"/>',
+sun:'<circle class="f" cx="32" cy="32" r="12"/><path d="M32 6v9M32 49v9M6 32h9M49 32h9M14 14l6 6M44 44l6 6M50 14l-6 6M20 44l-6 6"/>',
+orbit:'<circle class="f" cx="32" cy="32" r="10"/><circle cx="32" cy="32" r="25"/><circle class="f" cx="54" cy="21" r="6"/>',
+lens:'<circle cx="28" cy="28" r="18"/><path d="M41 41l16 16"/><path class="f" d="M28 18a10 10 0 100 20 10 10 0 000-20z"/>',
+microbe:'<rect class="f" x="14" y="22" width="36" height="20" rx="10" transform="rotate(30 32 32)"/><path d="M14 16l6 6M52 46l8 6M44 12l-4 10M18 52l6-10M6 34l10-2M58 28l-10 2"/>',
+shield:'<path d="M32 6l22 8v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><path class="f" d="M27 18h10v9h9v10h-9v9H27v-9h-9V27h9z"/>',
+coil:'<path class="f" d="M8 28h48v10H8z"/><path d="M16 20q8 12 0 26M26 20q8 12 0 26M36 20q8 12 0 26M46 20q8 12 0 26M8 52l8-6M46 20l10-10"/>',
+push:'<rect class="f" x="32" y="20" width="24" height="24" rx="3"/><path d="M6 32h22M20 24l8 8-8 8M6 52h52"/>',
+cyclone:'<path d="M54 16C40 4 14 10 12 30M10 48c14 12 40 6 42-14M44 22c-8-8-26-4-24 10s20 16 24 4"/><circle class="f" cx="32" cy="32" r="5"/>',
+atoms:'<circle class="f" cx="20" cy="22" r="10"/><circle cx="44" cy="24" r="10"/><circle class="f" cx="34" cy="46" r="11"/><path d="M29 24h5M24 31l5 7M41 34l-3 3"/>',
+lensbi:'<path class="f" d="M32 6q18 26 0 52-18-26 0-52z"/><path d="M4 20h28l26 12M4 44h28l26-12"/>',
+moon:'<path class="f" d="M40 8a24 24 0 100 48 30 30 0 010-48z"/><path d="M50 14v8M46 18h8M52 40v6M49 43h6"/>',
+web:'<circle class="f" cx="32" cy="12" r="7"/><circle class="f" cx="12" cy="46" r="7"/><circle class="f" cx="52" cy="46" r="7"/><path d="M28 18L16 40M36 18l12 22M19 46h26"/>',
+earth:'<circle cx="32" cy="32" r="25"/><path class="f" d="M20 12q14 4 10 12t-14 8q-6 0-8-4 2-12 12-16zM38 34q14-4 14 6-6 12-12 14-8-10-2-20z"/>'};
+const icon=(n,c)=>el('span',{class:'ico',style:c?`--c:${c}`:'',html:`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${(I[n]||I.flask).replace(/class="f"/g,'fill="rgba(255,255,255,.45)"')}</svg>`});
+const col=c=>`var(--c${c})`;
+
+/* ---------- difficulty ---------- */
+const LV={
+ easy:{n:'Easy',hint:'More time, more lives, fewer choices',opts:3,qn:8,qt:40,lives:5,tf:90,tfPen:0,pairs:4,flip:2000,sortN:8,sortT:0,sortMiss:99,words:4,rockets:8,bz:8,bzPen:0,tug:4,ct:0},
+ medium:{n:'Medium',hint:'The standard game',opts:4,qn:10,qt:25,lives:3,tf:60,tfPen:0,pairs:6,flip:1300,sortN:10,sortT:0,sortMiss:99,words:5,rockets:6,bz:10,bzPen:1,tug:5,ct:0},
+ hard:{n:'Hard',hint:'Short timers, strict rules',opts:4,qn:12,qt:12,lives:2,tf:45,tfPen:3,pairs:6,flip:650,sortN:12,sortT:45,sortMiss:3,words:6,rockets:4,bz:12,bzPen:2,tug:7,ct:12}};
+let level=store.get('sq-level','medium');if(!LV[level])level='medium';
+const lv=()=>LV[level];
+const choices=q=>shuf([q.a,...shuf(q.o.filter(o=>o!==q.a)).slice(0,lv().opts-1)]);
+function levelPicker(){return el('div',{class:'levels',role:'group','aria-label':'Difficulty'},Object.entries(LV).map(([k,v])=>el('button',{type:'button',class:'lv lv-'+k,'aria-pressed':String(k===level),title:v.hint,onclick:()=>{level=k;store.set('sq-level',k);toast(v.n+' mode: '+v.hint);route()}},v.n)))}
+
+/* ---------- shell ---------- */
+const app=$('#app'),main=$('#main');
+let zoom=store.get('sq-zoom',1),desk=store.get('sq-desk',false);
+function layout(){
+  const w=document.documentElement.clientWidth,h=innerHeight;
+  let z=zoom;
+  if(desk&&w<1100){z=zoom*w/1100;app.style.width='1100px'}else{
+    app.style.width='';
+    if(w>1500)z=zoom*Math.min(w/1350,Math.max(1,h/720),1.7);
+  }
+  app.style.zoom=z;
+  const logical=desk&&w<1100?1100/zoom:w/z;
+  app.classList.toggle('wide',logical>=900);app.classList.toggle('narrow',logical<640);
+  $('#zv').textContent=Math.round(zoom*100)+'%';
+  $('#bd').setAttribute('aria-pressed',desk);
+}
+function setZoom(d){zoom=d?Math.min(1.8,Math.max(.6,+(zoom+d).toFixed(1))):1;store.set('sq-zoom',zoom);layout()}
+$('#zi').onclick=()=>setZoom(.1);$('#zo').onclick=()=>setZoom(-.1);$('#zv').onclick=()=>setZoom(0);
+$('#bd').onclick=()=>{desk=!desk;store.set('sq-desk',desk);layout();toast(desk?'Desktop mode on: full wide layout, pinch or zoom to read':'Adaptive layout on')};
+$('#bf').onclick=async()=>{
+  if(document.fullscreenElement){document.exitFullscreen();return}
+  if(app.classList.contains('focus')){app.classList.remove('focus');$('#bf').setAttribute('aria-pressed',false);return}
+  try{await document.documentElement.requestFullscreen()}catch(e){app.classList.add('focus');$('#bf').setAttribute('aria-pressed',true);toast('This viewer does not allow full screen. Focus mode is on instead.')}
+};
+document.addEventListener('fullscreenchange',()=>{$('#bf').setAttribute('aria-pressed',!!document.fullscreenElement);layout()});
+$('#bs').onclick=()=>{sound=!sound;store.set('sq-sound',sound);$('#bs').textContent=sound?'Sound on':'Sound off'};
+$('#bs').textContent=sound?'Sound on':'Sound off';
+$('#home').onclick=()=>go('');
+const parent=()=>{const h=location.hash.slice(1),m=h.match(/^c([678])(-(\d+|mix))?(-[a-z]+)?$/);if(!m)return'';return m[4]?`c${m[1]}-${m[3]}`:m[2]?'c'+m[1]:''};
+$('#bk').onclick=()=>go(parent());
+addEventListener('keydown',e=>{if(e.key==='Escape'&&location.hash.length>1&&!document.fullscreenElement)go(parent())});
+addEventListener('resize',layout);
+
+const go=h=>{if(location.hash.slice(1)===h)route();else location.hash=h};
+addEventListener('hashchange',route);
+function route(){
+  life.forEach(f=>f());life=[];main.innerHTML='';
+  const h=location.hash.slice(1),m=h.match(/^c([678])(?:-(\d+|mix))?(?:-([a-z]+))?$/);
+  $('#bk').hidden=!(m||PAGES[h]);
+  if(!m)(PAGES[h]||home)();else if(!m[2])classPage(+m[1]);else{
+    const c=+m[1],ch=m[2]==='mix'?mix(c):CH[c][m[2]-1];
+    if(!ch)classPage(c);else if(!m[3]||!GAMES[m[3]]||!GAMES[m[3]].has(ch))chapter(ch);else play(ch,m[3]);
+  }
+  scrollTo(0,0);
+}
+const mix=c=>({c,n:'mix',t:`Class ${c} mega challenge`,icon:'planet',N:[],O:[],S:[],Q:CH[c].flatMap(x=>x.Q),M:CH[c].flatMap(x=>x.M),T:CH[c].flatMap(x=>x.T)});
+const starsOf=ch=>Object.entries(stars).filter(([k])=>k.startsWith(`${ch.c}-${ch.n}-`)).reduce((s,[,v])=>s+v,0);
+
+function spaceAnim(box){
+  const c=el('canvas',{'aria-hidden':'true'});box.prepend(c);const g=c.getContext('2d');let raf,t=0;
+  const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  (function f(){const w=c.width=c.clientWidth||800,h=c.height=c.clientHeight||500;t+=.008;
+    for(let i=0;i<90;i++){g.fillStyle=`hsla(${190+i*29%170},90%,80%,${.35+.35*Math.sin(t*3+i)})`;g.beginPath();g.arc((i*137.5)%w,(i*71.3)%h,.6+i%3*.7,0,7);g.fill()}
+    g.strokeStyle='rgba(150,170,255,.18)';g.lineWidth=1.5;[.42,.3,.18].forEach(r=>{g.beginPath();g.ellipse(w/2,h*.62,w*r*1.1,h*r*.7,0,0,7);g.stroke()});
+    const p=(t*.12)%1.4-.2,x=p*w,y=h*.22+Math.sin(p*7)*26;g.save();g.translate(x,y);g.rotate(Math.cos(p*7)*.3);
+    g.fillStyle='#ffb02e';g.beginPath();g.moveTo(-18,-5);g.lineTo(-34-Math.random()*12,0);g.lineTo(-18,5);g.fill();
+    g.fillStyle='#e9edff';g.beginPath();g.ellipse(0,0,20,9,0,0,7);g.fill();g.fillStyle='#e8435f';g.beginPath();g.moveTo(-10,-7);g.lineTo(-20,-16);g.lineTo(-17,-3);g.moveTo(-10,7);g.lineTo(-20,16);g.lineTo(-17,3);g.fill();
+    g.fillStyle='#2f7de1';g.beginPath();g.arc(6,0,4,0,7);g.fill();g.restore();
+    if(!still)raf=requestAnimationFrame(f)})();
+  life.push(()=>cancelAnimationFrame(raf));
+}
+const pick=a=>a[Math.random()*a.length|0];
+const allCh=()=>[...CH[6],...CH[7],...CH[8]];
+function surprise(){const ch=pick(allCh()),k=pick(Object.keys(GAMES).filter(k=>!GAMES[k].two&&GAMES[k].has(ch)));go(`c${ch.c}-${ch.n}-${k}`)}
+function home(){
+  const total=Object.values(stars).reduce((a,b)=>a+b,0);
+  const rank=total>=150?'Nobel dreamer':total>=60?'Senior scientist':total>=20?'Lab explorer':'Curious beginner';
+  const world=(c,name,ic)=>el('button',{type:'button',class:'world w'+c,style:`--c:${col(c)}`,onclick:()=>go('c'+c)},el('span',{class:'globe'},icon(ic,'transparent')),el('b',{},'Class '+c),el('small',{},name),el('small',{},`${CH[c].length} chapters`));
+  const stage=el('section',{class:'space'},el('div',{class:'inner'},
+    el('h1',{},'Science Quest'),el('p',{},'Choose your planet and start exploring'),
+    el('div',{class:'worlds'},world(6,'Green planet','leaf'),world(7,'Fire planet','flame'),world(8,'Nebula planet','atoms')),
+    el('div',{class:'row',style:'justify-content:center'},el('span',{class:'badge'},`★ ${total} stars`),el('span',{class:'badge'},rank)),
+    el('p',{style:'margin:14px 0 6px'},'Game level'),levelPicker(),el('p',{class:'sm'},lv().hint)));
+  const menu=(t,d,ic,c,f)=>el('button',{type:'button',class:'menu',style:`--c:${c}`,onclick:f},icon(ic,'rgba(255,255,255,.2)'),el('b',{},t),el('small',{},d));
+  main.append(stage,el('nav',{class:'menus','aria-label':'Main menu'},
+    menu('Virtual labs',`${allCh().filter(x=>x.lab).length} experiments to try`,'flask','#0e7c86',()=>go('labs')),
+    menu('Battle arena','2-player games on one screen','push','#c22f62',()=>go('arena')),
+    menu('Notes library','Important points, every chapter','lens','#3b4cca',()=>go('notes')),
+    menu('Surprise me','Jump into a random game','planet','#a35c00',surprise)));
+  spaceAnim(stage);
+}
+const head=(t,extra)=>main.append(el('div',{class:'bar'},el('h1',{},t),extra));
+const PAGES={
+ labs(){head('Virtual labs',levelPicker());[6,7,8].forEach(c=>main.append(el('h2',{class:'sec'},'Class '+c),el('div',{class:'grid'},CH[c].filter(x=>x.lab).map(ch=>el('button',{type:'button',class:'tile',style:`--c:${col(c)}`,onclick:()=>go(`c${c}-${ch.n}-lab`)},icon(ch.icon,col(c)),el('span',{},el('small',{},'Chapter '+ch.n),el('b',{},ch.t)))))))},
+ arena(){head('Battle arena',levelPicker());[6,7,8].forEach(c=>main.append(el('h2',{class:'sec'},`Class ${c}, all chapters mixed`),el('div',{class:'grid'},Object.entries(GAMES).filter(([,g])=>g.two).map(([k,g])=>el('button',{type:'button',class:'tile',style:`--c:${col(c)}`,onclick:()=>go(`c${c}-mix-${k}`)},icon(g.icon,col(c)),el('span',{},el('b',{},g.name),el('small',{},g.desc)))))));
+   main.append(el('p',{},'For a single chapter, open the chapter and pick a 2-player game there.'))},
+ notes(){head('Notes library');[6,7,8].forEach(c=>main.append(el('h2',{class:'sec'},'Class '+c),...CH[c].map(ch=>el('details',{class:'note',style:`--c:${col(c)}`},el('summary',{},`${ch.n}. ${ch.t}`),el('ul',{class:'notes'},ch.N.map(n=>el('li',{},n))),btn('Play this chapter',()=>go(`c${c}-${ch.n}`))))))}
+};
+function classPage(c){
+  main.append(el('div',{class:'bar'},el('h1',{},'Class '+c+' Science'),levelPicker()),
+  el('div',{class:'grid'},CH[c].map(ch=>el('button',{class:'tile',style:`--c:${col(c)}`,onclick:()=>go(`c${c}-${ch.n}`)},icon(ch.icon,col(c)),el('span',{},el('small',{},`Chapter ${ch.n}${ch.lab?' · has a lab':''}`),el('b',{},ch.t),el('small',{},'★ '+starsOf(ch)))))),
+  el('h2',{class:'sec'},'Revise the whole class'),
+  el('button',{class:'tile',style:`--c:${col(c)}`,onclick:()=>go(`c${c}-mix`)},icon('planet',col(c)),el('span',{},el('b',{},`Class ${c} mega challenge`),el('small',{},'Mixed questions from all chapters, solo or 2 players'))));
+}
+function chapter(ch){
+  const list=Object.entries(GAMES).filter(([,g])=>g.has(ch));
+  const tiles=two=>el('div',{class:'grid'},list.filter(([,g])=>!!g.two===two).map(([k,g])=>el('button',{class:'tile',style:`--c:${col(ch.c)}`,onclick:()=>go(`c${ch.c}-${ch.n}-${k}`)},icon(g.icon,two?'var(--p1)':col(ch.c)),el('span',{},el('b',{},g.name),el('small',{},g.desc+(stars[`${ch.c}-${ch.n}-${k}`]?' · '+'★'.repeat(stars[`${ch.c}-${ch.n}-${k}`]):''))))));
+  main.append(el('div',{class:'bar'},el('div',{class:'row'},icon(ch.icon,col(ch.c)),el('h1',{},ch.t)),levelPicker()));
+  const games=el('div',{},el('h2',{class:'sec',style:'margin-top:0'},'Play solo'),tiles(false),el('h2',{class:'sec'},'2 players, one screen'),tiles(true));
+  if(ch.N.length)main.append(el('div',{class:'split'},el('div',{class:'panel',style:`--c:${col(ch.c)}`},el('h2',{},'Important notes'),el('ul',{class:'notes',style:'margin-top:10px'},ch.N.map(t=>el('li',{},t)))),games));else main.append(games);
+}
+function play(ch,k){
+  const g=GAMES[k],root=el('div',{style:`--c:${col(ch.c)}`});
+  main.append(el('div',{class:'bar'},el('h2',{},g.name),el('div',{class:'row'},levelPicker(),btn('Restart',route))),el('p',{style:'color:var(--mut);margin:0 0 10px'},ch.t),root);
+  g.run(ch,root,n=>{const key=`${ch.c}-${ch.n}-${k}`;if(n>(stars[key]||0)){stars[key]=n;store.set('sq-stars',stars)}});
+}
+function result(root,title,sub,n){
+  root.innerHTML='';
+  root.append(el('div',{class:'panel center'},el('h2',{},title),n!=null&&el('div',{class:'big'},'★'.repeat(n)+'☆'.repeat(3-n)),el('p',{},sub),el('div',{class:'row',style:'justify-content:center'},btn('Play again',route,'pri'),btn('Other games',()=>go(location.hash.slice(1).replace(/-[a-z]+$/,''))))));
+  if(n==null||n>=2){confetti();beep(true)}
+}
+const rate=f=>f>=.85?3:f>=.6?2:f>=.3?1:0;
+
+/* ---------- games ---------- */
+function options(q,pick){const box=el('div',{class:'opts'});choices(q).forEach(o=>box.append(el('button',{type:'button',class:'opt','data-ok':o===q.a?'1':false,onclick:e=>pick(o===q.a,e.currentTarget,box)},o)));return box}
+
+function quiz(ch,root,done){
+  const L=lv(),qs=shuf(ch.Q).slice(0,L.qn);let i=0,score=0,right=0,lives=L.lives,streak=0,stop;
+  (function next(){
+    if(i>=qs.length||!lives){const n=rate(right/qs.length);done(n);return result(root,lives?'Quiz complete':'Out of lives',`${right} of ${qs.length} correct · ${score} points`,n)}
+    const q=qs[i];let time=L.qt,locked=false;root.innerHTML='';
+    const t=el('i'),end=(ok,b,box)=>{if(locked)return;locked=true;stop();box.querySelector('[data-ok]').classList.add('ok');
+      if(ok){right++;streak++;score+=100+Math.round(time*100/L.qt)+(streak>2?50:0)}else{b?.classList.add('no');lives--;streak=0}beep(ok);i++;later(next,ok?900:1900)};
+    const box=options(q,end);
+    root.append(el('div',{class:'bar'},el('span',{class:'pill'},`Question ${i+1} / ${qs.length}`),el('span',{class:'pill'},'♥'.repeat(lives)+'♡'.repeat(L.lives-lives)),el('span',{class:'pill'},`${score} pts${streak>2?' · streak '+streak:''}`)),el('div',{class:'meter'},t),el('div',{class:'q'},q.q),box);
+    t.style.width='100%';stop=every(()=>{time--;t.style.width=time*100/L.qt+'%';if(time<=0)end(false,null,box)},1000);
+  })();
+}
+function tfGame(ch,root,done){
+  const qs=shuf(ch.T);const L=lv();let i=0,sc=0,total=0,time=L.tf,over=false;
+  const body=el('div',{class:'panel center'}),tm=el('span',{class:'pill'},L.tf+' s'),s=el('span',{class:'pill'},'0 correct');root.append(el('div',{class:'bar'},tm,s),body);
+  const finish=()=>{over=true;stop();const n=rate(total?sc/total*Math.min(1,total/5):0);done(n);result(root,'Sprint over',`${sc} correct out of ${total} statements`,n)};
+  const ans=v=>{if(over)return;const q=qs[i];const ok=q.a===v;total++;if(ok)sc++;else time=Math.max(1,time-L.tfPen);if(!ok)toast(`That one is ${q.a?'TRUE':'FALSE'}: ${q.q}`);beep(ok);s.textContent=sc+' correct';if(++i>=qs.length)finish();else show()};
+  const show=()=>{body.innerHTML='';body.append(el('div',{class:'q'},qs[i].q),el('div',{class:'row',style:'justify-content:center'},btn('✔ True',()=>ans(true),'pri'),btn('✘ False',()=>ans(false))),el('p',{},'Keys: ',el('kbd',{},'←'),' true  ',el('kbd',{},'→'),' false'))};
+  const stop=every(()=>{tm.textContent=--time+' s';if(time<=0)finish()},1000);
+  onKey(e=>{if(e.key==='ArrowLeft')ans(true);if(e.key==='ArrowRight')ans(false)});show();
+}
+function memory(ch,root,done,two){
+  const L=lv(),pairs=shuf(ch.M).slice(0,L.pairs);
+  const deck=shuf(pairs.flatMap((p,i)=>[{i,t:p[0]},{i,t:p[1]}]));
+  let open=[],found=0,moves=0,turn=0,sc=[0,0],lock=false;
+  const info=el('div',{class:'bar'});root.append(info);
+  const upd=()=>{info.innerHTML='';if(two)[0,1].forEach(p=>info.append(el('span',{class:'pill',style:`border:3px solid var(--p${p+1})`},`Player ${p+1}: ${sc[p]}${turn===p?' ◀ your turn':''}`)));else info.append(el('span',{class:'pill'},`Moves ${moves}`),el('span',{class:'pill'},`Pairs ${found} / ${pairs.length}`))};
+  const grid=el('div',{class:'cards',style:'max-width:760px'});root.append(grid);
+  deck.forEach(d=>{const b=el('button',{type:'button',class:'mc','aria-label':'Hidden card',onclick:()=>{
+    if(lock||b.classList.contains('up')||b.classList.contains('done'))return;b.classList.add('up');b.textContent=d.t;b.removeAttribute('aria-label');open.push({b,d});
+    if(open.length<2)return;moves++;const[x,y]=open;open=[];
+    if(x.d.i===y.d.i){x.b.classList.add('done');y.b.classList.add('done');found++;sc[turn]++;beep(true);upd();
+      if(found===pairs.length)later(()=>{if(two)result(root,sc[0]===sc[1]?'It is a draw':`Player ${sc[0]>sc[1]?1:2} wins`,`${sc[0]} pairs to ${sc[1]}`);else{const n=moves<=pairs.length*1.5?3:moves<=pairs.length*2.2?2:1;done(n);result(root,'All pairs matched',`Finished in ${moves} moves`,n)}},700)}
+    else{lock=true;beep(false);later(()=>{[x,y].forEach(o=>{o.b.classList.remove('up');o.b.textContent='?'});lock=false;turn=two?1-turn:0;upd()},L.flip)}
+  }},'?');grid.append(b)});upd();
+}
+function sortGame(ch,root,done){
+  const set=shuf(ch.S)[0];const items=shuf(set.b.flatMap((b,i)=>b.it.map(t=>({t,i})))).slice(0,lv().sortN);
+  const L=lv();let k=0,miss=0,left=L.sortT,dead=false;
+  const chip=el('div',{class:'drag',tabindex:'0',role:'button'}),count=el('span',{class:'pill'});
+  const bins=set.b.map((b,i)=>el('button',{type:'button',class:'bin',onclick:()=>drop(i)},el('h3',{},b.n)));
+  root.append(el('div',{class:'bar'},el('h3',{},set.t),count),chip,el('p',{class:'center'},'Drag the card into a basket, or tap the basket.'),el('div',{class:'bins'},bins));
+  const show=()=>{chip.textContent=items[k].t;count.textContent=`${k} / ${items.length} · ${miss} mistakes${L.sortMiss<99?' of '+L.sortMiss:''}${L.sortT?' · '+left+' s':''}`};
+  const fail=why=>{dead=true;done(0);result(root,why,`${k} of ${items.length} cards sorted`,0)};
+  if(L.sortT){const stop=every(()=>{if(dead||k>=items.length)return stop();left--;show();if(left<=0){stop();fail('Time is up')}},1000)}
+  function drop(i){if(dead||k>=items.length)return;const it=items[k];
+    if(it.i===i){bins[i].append(el('span',{class:'chip'},it.t));beep(true);k++;if(k===items.length){const n=miss===0?3:miss<=3?2:1;done(n);later(()=>result(root,'All sorted',`${miss} mistakes`,n),600);chip.remove()}else show()}
+    else{miss++;beep(false);chip.classList.remove('shake');void chip.offsetWidth;chip.classList.add('shake');show();if(miss>=L.sortMiss)fail('Too many mistakes')}}
+  let sx,sy,z;const at=e=>{chip.style.pointerEvents='none';const h=document.elementFromPoint(e.clientX,e.clientY)?.closest('.bin');chip.style.pointerEvents='';return bins.indexOf(h)};
+  chip.onpointerdown=e=>{sx=e.clientX;sy=e.clientY;z=chip.getBoundingClientRect().width/chip.offsetWidth||1;chip.setPointerCapture(e.pointerId)};
+  chip.onpointermove=e=>{if(sx==null)return;chip.style.transform=`translate(${(e.clientX-sx)/z}px,${(e.clientY-sy)/z}px)`;const i=at(e);bins.forEach((b,j)=>b.classList.toggle('hot',i===j))};
+  chip.onpointerup=chip.onpointercancel=e=>{if(sx==null)return;const i=at(e);sx=null;chip.style.transform='';bins.forEach(b=>b.classList.remove('hot'));if(i>=0)drop(i)};
+  show();
+}
+function orderGame(ch,root,done){
+  const set=shuf(ch.O)[0];let k=0,miss=0;
+  const out=el('ol',{class:'notes'}),pool=el('div',{class:'seq'});
+  root.append(el('h3',{},set.t),el('p',{},{easy:'Tap the steps in order. The first one is done for you.',medium:'Tap the steps in the correct order.',hard:'Tap the steps in order. One mistake starts you again.'}[level]),el('div',{class:'split'},pool,el('div',{class:'panel'},out)));
+  const fill=()=>shuf(set.s.map((t,i)=>({t,i}))).forEach(s=>pool.append(el('button',{type:'button',class:'opt',onclick:e=>{const b=e.currentTarget;
+    if(s.i===k){out.append(el('li',{},s.t));b.remove();k++;beep(true);if(k===set.s.length){const n=miss===0?3:miss<3?2:1;done(n);later(()=>result(root,'Perfect order',set.s.join(' → '),n),900)}}
+    else{miss++;beep(false);b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');
+      if(level==='hard'&&k){toast('Start again from step 1');k=0;out.innerHTML='';mount()}}}},s.t)));
+  const mount=()=>{pool.innerHTML='';fill();if(level==='easy')[...pool.children].find(b=>b.textContent===set.s[0]).click()};
+  mount();
+}
+function wordGame(ch,root,done){
+  const words=shuf(ch.M.filter(m=>/^[A-Za-z -]{3,18}$/.test(m[0]))).slice(0,lv().words);let w=0,wins=0;
+  (function next(){
+    if(w>=words.length){const n=rate(wins/words.length);done(n);return result(root,'Mission over',`${wins} of ${words.length} words rescued`,n)}
+    const[word,clue]=words[w],W=word.toUpperCase(),got=new Set(level==='easy'?[W[0]]:[]);let life6=lv().rockets,over=false;root.innerHTML='';
+    const slots=el('div',{class:'word'}),fuel=el('span',{class:'pill'}),keys=el('div',{class:'keys'});
+    const draw=()=>{slots.innerHTML='';[...W].forEach(c=>slots.append(/[A-Z]/.test(c)?el('span',{},got.has(c)||over?c:' '):el('span',{class:'sp'},c)));fuel.textContent='🚀 '.repeat(life6)||'No rockets left'};
+    const guess=c=>{const b=keys.querySelector(`[data-k="${c}"]`);if(over||!b||b.disabled)return;b.disabled=true;
+      if(W.includes(c)){got.add(c);beep(true)}else{life6--;beep(false)}
+      const win=[...W].every(x=>!/[A-Z]/.test(x)||got.has(x));
+      if(win||!life6){over=true;if(win)wins++;w++;toast(win?'Rescued: '+word:'The word was '+word);later(next,1500)}draw()};
+    'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach(c=>keys.append(el('button',{type:'button',class:'btn','data-k':c,onclick:()=>guess(c)},c)));
+    got.forEach(c=>{const b=keys.querySelector(`[data-k="${c}"]`);if(b)b.disabled=true});
+    root.append(el('div',{class:'bar'},el('span',{class:'pill'},`Word ${w+1} / ${words.length}`),fuel),el('div',{class:'q center'},'Clue: '+clue),slots,keys);draw();
+    onKeyNow=guess;
+  })();
+  onKey(e=>{if(e.key.length===1&&!e.ctrlKey&&!e.metaKey)onKeyNow(e.key.toUpperCase())});
+}
+let onKeyNow=()=>{};
+
+/* ---- 2 player ---- */
+function buzzer(ch,root){
+  const L=lv(),qs=shuf(ch.Q).slice(0,L.bz);let i=0,sc=[0,0],pick;
+  const K=[['1','2','3','4'],['7','8','9','0']];
+  onKey(e=>K.forEach((ks,p)=>{const j=ks.indexOf(e.key);if(j>=0)pick?.(p,j)}));
+  (function next(){
+    if(i>=qs.length)return result(root,sc[0]===sc[1]?'It is a draw':`Player ${sc[0]>sc[1]?1:2} wins`,`${sc[0]} to ${sc[1]}`);
+    const q=qs[i],o=choices(q),out=[false,false];let over=false;root.innerHTML='';
+    const sides=[0,1].map(p=>o.map((t,j)=>el('button',{type:'button',class:'opt',onclick:()=>pick(p,j)},el('kbd',{},K[p][j]),' '+t)));
+    pick=(p,j)=>{if(over||out[p])return;const ok=o[j]===q.a;beep(ok);
+      if(ok){sc[p]++;over=true;sides[p][j].classList.add('ok')}else{sc[p]=Math.max(0,sc[p]-L.bzPen);out[p]=true;sides[p][j].classList.add('no');if(out[0]&&out[1]){over=true;[0,1].forEach(s=>sides[s][o.indexOf(q.a)].classList.add('ok'))}}
+      $('#s'+p,root).textContent=sc[p];if(over){i++;later(next,1500)}};
+    root.append(el('p',{class:'center'},`Question ${i+1} of ${qs.length}. First correct answer scores. A wrong one ${L.bzPen?'costs '+L.bzPen:'only locks you out'}.`),el('div',{class:'panel q center'},q.q),
+      el('div',{class:'duel'},[0,1].map(p=>el('div',{class:'pl',style:`--p:var(--p${p+1})`},el('h3',{},'Player '+(p+1),el('span',{id:'s'+p},sc[p])),el('div',{class:'opts'},sides[p])))));
+  })();
+}
+function tug(ch,root){
+  let pos=0,over=false;const qs=ch.Q;
+  const cv=el('canvas',{width:800,height:180,'aria-label':'Tug of war rope'}),g=cv.getContext('2d');
+  const paint=()=>{g.clearRect(0,0,800,180);g.fillStyle='#1f7a4a';g.fillRect(0,150,800,30);
+    g.strokeStyle='#fff';g.setLineDash([6,6]);g.beginPath();g.moveTo(400,20);g.lineTo(400,150);g.stroke();g.setLineDash([]);
+    const x=400+pos*200/lv().tug;g.strokeStyle='#d9a066';g.lineWidth=7;g.beginPath();g.moveTo(x-260,100);g.lineTo(x+260,100);g.stroke();
+    g.fillStyle='#ffc44d';g.fillRect(x-7,82,14,36);
+    [[-1,'#ff5c8a'],[1,'#3cb4ff']].forEach(([d,c])=>[190,250].forEach(off=>{const px=x+d*off;g.strokeStyle=c;g.fillStyle=c;g.lineWidth=8;g.lineCap='round';g.beginPath();g.arc(px+d*22,62,13,0,7);g.fill();g.beginPath();g.moveTo(px+d*18,78);g.lineTo(px,118);g.lineTo(px-d*18,150);g.moveTo(px,118);g.lineTo(px+d*6,150);g.moveTo(px+d*14,86);g.lineTo(px-d*8,100);g.stroke()}));g.lineWidth=2};
+  const sides=[0,1].map(p=>{const box=el('div',{class:'pl',style:`--p:var(--p${p+1})`});let deck=[];
+    const ask=()=>{if(over)return;if(!deck.length)deck=shuf(qs);const q=deck.pop();let locked=false;box.innerHTML='';
+      box.append(el('h3',{},'Player '+(p+1)),el('p',{},q.q),options(q,(ok,b)=>{if(locked||over)return;locked=true;b.classList.add(ok?'ok':'no');beep(ok);
+        pos+=(ok?1:-1)*(p?1:-1)*(ok?1:.5);paint();
+        if(Math.abs(pos)>=lv().tug){over=true;later(()=>result(root,`Player ${pos<0?1:2} wins the tug of war`,'Great pulling!'),700)}else later(ask,ok?500:1600)}))};
+    ask();return box});
+  root.append(el('div',{class:'screen'},cv),el('p',{class:'center'},'Answer your own questions as fast as you can to pull the rope to your side.'),el('div',{class:'duel'},sides));paint();
+}
+function conquer(ch,root){
+  const B=Array(9).fill(null);let turn=0,deck=[],busy=false,over=false;
+  const status=el('p',{class:'center q'}),qbox=el('div',{class:'panel'}),board=el('div',{class:'board'});
+  const mark=['✕','◯'];
+  const say=()=>{status.textContent=`Player ${turn+1} (${mark[turn]}): pick a square`;status.style.color=`var(--p${turn+1})`};
+  const cells=B.map((_,i)=>el('button',{type:'button',class:'cell','aria-label':'Square '+(i+1),onclick:()=>{
+    if(busy||over||B[i]!=null)return;busy=true;if(!deck.length)deck=shuf(ch.Q);const q=deck.pop();let ans=false,left=lv().ct,stop;qbox.innerHTML='';
+    const clock=left?el('span',{class:'pill'},left+' s'):null;
+    const box_=options(q,(ok,b,box)=>{if(ans)return;ans=true;stop?.();beep(ok);b?.classList.add(ok?'ok':'no');box.querySelector('[data-ok]').classList.add('ok');
+      later(()=>{if(ok){B[i]=turn;cells[i].textContent=mark[turn];cells[i].style.color=`var(--p${turn+1})`}
+        const win=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].find(l=>l.every(j=>B[j]===turn));
+        qbox.textContent='Pick a square to get a question.';
+        if(win){over=true;win.forEach(j=>cells[j].classList.add('win'));later(()=>result(root,`Player ${turn+1} conquers the board`,'Three in a row'),900)}
+        else if(B.every(x=>x!=null)){const n=B.filter(x=>x===0).length;result(root,`Player ${n>4?1:2} wins`,'Board full: most squares wins')}
+        else{turn=1-turn;busy=false;say()}},ok?700:1800)});
+    qbox.append(...[clock,el('div',{class:'q'},q.q),box_].filter(Boolean));
+    if(left)stop=every(()=>{clock.textContent=--left+' s';if(left<=0&&!ans){toast('Time is up');const w=box_.querySelector('button:not([data-ok])');w.click()}},1000);
+  }}));
+  board.append(...cells);qbox.textContent='Pick a square to get a question.';
+  root.append(status,el('div',{class:'split'},board,qbox));say();
+}
+const GAMES={
+ lab:{name:'Virtual lab',desc:'Experiment with a live model',icon:'flask',has:c=>!!c.lab,run:(c,r,d)=>runLab(c.lab,r,d)},
+ quiz:{name:'Quiz rush',desc:'Timed questions with lives',icon:'bulb',has:c=>1,run:quiz},
+ sort:{name:'Sorting lab',desc:'Drag each card to its basket',icon:'sieve',has:c=>c.S.length,run:sortGame},
+ order:{name:'Step builder',desc:'Put the process in order',icon:'ruler',has:c=>c.O.length,run:orderGame},
+ match:{name:'Memory match',desc:'Flip cards and pair terms',icon:'cube',has:c=>1,run:(c,r,d)=>memory(c,r,d,false)},
+ word:{name:'Word rocket',desc:'Spell the term from its clue',icon:'planet',has:c=>1,run:wordGame},
+ tf:{name:'True or false sprint',desc:'Beat the clock, think fast',icon:'clock',has:c=>1,run:tfGame},
+ buzzer:{two:1,name:'Buzzer battle',desc:'Race to answer first',icon:'push',has:c=>1,run:buzzer},
+ tug:{two:1,name:'Tug of war',desc:'Each answer pulls the rope',icon:'growth',has:c=>1,run:tug},
+ conquer:{two:1,name:'Grid conquest',desc:'Answer to claim a square',icon:'cube',has:c=>1,run:conquer},
+ duo:{two:1,name:'Memory duel',desc:'Take turns finding pairs',icon:'web',has:c=>1,run:(c,r,d)=>memory(c,r,d,true)}
+};
+
+/* ---------- virtual labs: all draw on an 800x450 stage ---------- */
+const TAU=Math.PI*2;
+function runLab(key,root,done){
+  const cv=el('canvas',{width:800,height:450,role:'img','aria-label':'Experiment view'}),g=cv.getContext('2d');
+  const ctrl=el('div',{class:'ctrl'}),info=el('div',{class:'info',role:'status'});
+  root.append(el('div',{class:'screen'},cv),ctrl,info);
+  let raf,frame=()=>{},t=0,last=performance.now(),used=0;
+  const api={g,cv,ctrl,
+    say:s=>{if(info.textContent!==s)info.textContent=s},
+    used:()=>{if(++used===3)done(1)},
+    win:(n=3)=>{done(n);beep(true);confetti()},
+    slider(label,min,max,val,step,cb){const o=el('b',{},String(val));const i=el('input',{type:'range',min,max,step,value:val,'aria-label':label,oninput:()=>{o.textContent=i.value;api.used();cb(+i.value)}});ctrl.append(el('label',{},label,i,o));return{set(v){i.value=v;o.textContent=v}}},
+    choose(label,names,cb,start=0){const bs=names.map((n,j)=>el('button',{type:'button',class:'btn'+(j===start?' pri':''),onclick:()=>{bs.forEach((b,k)=>b.classList.toggle('pri',k===j));api.used();cb(j)}},n));ctrl.append(el('div',{class:'row'},label&&el('span',{},label),bs))},
+    button(n,f){const b=btn(n,()=>{api.used();f()});ctrl.append(b);return b},
+    drag(down,move){let on=false;const p=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*800/r.width,(e.clientY-r.top)*450/r.height]};
+      cv.onpointerdown=e=>{const[x,y]=p(e);if(down(x,y)!==false){on=true;cv.setPointerCapture(e.pointerId);move?.(x,y);api.used()}};
+      cv.onpointermove=e=>{if(on)move?.(...p(e))};cv.onpointerup=cv.onpointercancel=()=>on=false},
+    loop:f=>frame=f,
+    text(s,x,y,size=18,c='#fff',al='center'){g.fillStyle=c;g.font=`700 ${size}px Nunito,system-ui,sans-serif`;g.textAlign=al;g.textBaseline='middle';g.fillText(s,x,y)},
+    dot(x,y,r,c){g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,TAU);g.fill()},
+    line(x1,y1,x2,y2,c='#fff',w=2){g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(x1,y1);g.lineTo(x2,y2);g.stroke()},
+    box(x,y,w,h,c,r=8){g.fillStyle=c;g.beginPath();g.roundRect?g.roundRect(x,y,w,h,r):g.rect(x,y,w,h);g.fill()},
+    arrow(x1,y1,x2,y2,c,w=4){api.line(x1,y1,x2,y2,c,w);const a=Math.atan2(y2-y1,x2-x1);g.fillStyle=c;g.beginPath();g.moveTo(x2,y2);g.lineTo(x2-14*Math.cos(a-.45),y2-14*Math.sin(a-.45));g.lineTo(x2-14*Math.cos(a+.45),y2-14*Math.sin(a+.45));g.fill()}
+  };
+  LABS[key](api);
+  (function f(now){const dt=Math.min(.05,((now||last)-last)/1000);last=now||last;t+=dt;g.fillStyle='#0b1030';g.fillRect(0,0,800,450);frame(t,dt);raf=requestAnimationFrame(f)})();
+  life.push(()=>cancelAnimationFrame(raf));
+}
+const LABS={
+magnet(a){const m=[{x:220,y:225,f:1},{x:580,y:225,f:1}];let h;
+  a.button('Flip left magnet',()=>m[0].f*=-1);a.button('Flip right magnet',()=>m[1].f*=-1);
+  a.drag((x,y)=>{h=m.find(o=>Math.abs(o.x-x)<95&&Math.abs(o.y-y)<60);return!!h},x=>{const o=m[h===m[0]?1:0];h.x=Math.max(90,Math.min(710,x));if(h===m[0])h.x=Math.min(h.x,o.x-170);else h.x=Math.max(h.x,o.x+170)});
+  a.loop(()=>{const poles=m.flatMap(o=>[{x:o.x-70*o.f,y:o.y,q:1},{x:o.x+70*o.f,y:o.y,q:-1}]);
+    for(let x=20;x<800;x+=34)for(let y=20;y<450;y+=34){let fx=0,fy=0;poles.forEach(p=>{const dx=x-p.x,dy=y-p.y,d=Math.max(20,Math.hypot(dx,dy));fx+=p.q*dx/d**3;fy+=p.q*dy/d**3});const L=Math.hypot(fx,fy)||1,s=Math.min(11,3+L*30000);a.line(x-fx/L*s,y-fy/L*s,x+fx/L*s,y+fy/L*s,'rgba(160,180,255,.55)',2)}
+    m.forEach(o=>{const l=o.f>0?['N','#e8435f','S','#2f7de1']:['S','#2f7de1','N','#e8435f'];a.box(o.x-85,o.y-30,85,60,l[1]);a.box(o.x,o.y-30,85,60,l[3]);a.text(l[0],o.x-60,o.y,28);a.text(l[2],o.x+60,o.y,28)});
+    const rep=m[0].f!==m[1].f,gap=m[1].x-m[0].x;const k=Math.min(90,2e6/(gap*gap));const y=110,dir=rep?-1:1;
+    a.arrow(m[0].x,y,m[0].x+dir*(20+k),y,'#ffc44d');a.arrow(m[1].x,y,m[1].x-dir*(20+k),y,'#ffc44d');
+    a.say(rep?'Like poles face each other, so they REPEL. Drag a magnet closer and the push grows.':'Unlike poles face each other, so they ATTRACT. Flip one magnet to see repulsion.')})},
+ruler(a){let s,len,score=0,round=0;const inp=el('input',{type:'number',step:'0.1',id:'ans','aria-label':'Length in cm',placeholder:'cm'});
+  const neu=()=>{round++;s=level==='easy'?0:level==='hard'||!(round%2)?1+Math.random()*3|0:0;len=(20+Math.random()*90|0)/10;inp.value=''};
+  a.ctrl.append(el('label',{},'Pencil length (cm)',inp));
+  const check=()=>{const v=parseFloat(inp.value);if(isNaN(v))return;if(Math.abs(v-len)<(level==='easy'?.15:.05)){score++;beep(true);toast('Correct: '+len.toFixed(1)+' cm');if(score===5)a.win();neu()}else{beep(false);toast('Try again. Subtract the start reading from the end reading.')}};
+  a.button('Check',check);inp.onkeydown=e=>{if(e.key==='Enter')check()};neu();
+  a.loop(()=>{const X=v=>50+v*46,g=a.g;a.box(30,230,740,110,'#f4cf6d',6);
+    for(let i=0;i<=150;i++){const x=X(i/10);a.line(x,230,x,i%10?(i%5?242:250):262,'#3a2a05',i%10?1:2);if(!(i%10))a.text(i/10,x,280,18,'#3a2a05')}
+    const x1=X(s),x2=X(s+len);a.box(x1,170,x2-x1-30,36,'#2fbf80',2);g.fillStyle='#f3d3a8';g.beginPath();g.moveTo(x2-30,170);g.lineTo(x2,188);g.lineTo(x2-30,206);g.fill();a.dot(x2-4,188,3,'#222');
+    a.line(x1,160,x1,230,'#ff7da0',1);a.line(x2,160,x2,230,'#ff7da0',1);
+    a.text(`Pencil ${round} · score ${score}`,400,60,22);a.text(s?'The pencil does not start at zero!':'Read both ends of the pencil',400,100,18,'#aab6ee')})},
+thermo(a){let c=37;const s=a.slider('Temperature °C',-10,110,37,1,v=>c=v);
+  [['Ice melts',0],['Room',25],['Body',37],['Water boils',100]].forEach(([n,v])=>a.button(n,()=>{c=v;s.set(v)}));
+  a.loop(()=>{const y=v=>360-(v+10)*2.6,col=c<=0?'#6cc8ff':c<40?'#4ee0a8':'#ff6a5c';a.box(230,35,44,350,'#dfe6ff',22);a.dot(252,390,38,'#dfe6ff');a.dot(252,390,28,col);a.box(242,y(c),20,390-y(c),col,6);
+    for(let v=-10;v<=110;v+=10){a.line(278,y(v),292,y(v));a.text(v+'°',315,y(v),15)}
+    a.text(c+' °C',560,130,54,col);a.text((c*9/5+32).toFixed(1)+' °F',560,200,30);a.text((c+273.15).toFixed(2)+' K',560,250,30);
+    a.say(c<=0?'At 0 °C water freezes and ice melts.':c>=100?'Around 100 °C water boils.':c>=36&&c<=38?'This is close to normal human body temperature, 37 °C.':c>38&&c<=42?'For a person, this would be a fever. Tell an adult.':'Slide to compare the three scales: K = °C + 273.15')})},
+states(a){let T=20;a.slider('Temperature °C',-30,140,20,1,v=>T=v);
+  const P=Array.from({length:70},(_,i)=>({x:240+i%10*34,y:400-(i/10|0)*30,hx:247+i%10*34,hy:402-(i/10|0)*30,vx:Math.random()-.5,vy:Math.random()-.5}));
+  a.loop((t,dt)=>{a.g.strokeStyle='#8fa0e8';a.g.lineWidth=4;a.g.strokeRect(200,30,400,395);
+    const st=T<=0?0:T<100?1:2;
+    P.forEach((p,i)=>{if(st===0){const j=1+(T+30)/15;p.x+=(p.hx-p.x)*.1+(Math.random()-.5)*j;p.y+=(p.hy-p.y)*.1+(Math.random()-.5)*j}
+      else{const sp=st===1?40+T:180+T;p.vx+=(Math.random()-.5)*.5;p.vy+=(Math.random()-.5)*.5+(st===1?.12:0);const L=Math.hypot(p.vx,p.vy)||1;p.x+=p.vx/L*sp*dt;p.y+=p.vy/L*sp*dt;
+        const top=st===1?270:40;if(p.x<212){p.x=212;p.vx=Math.abs(p.vx)}if(p.x>588){p.x=588;p.vx=-Math.abs(p.vx)}if(p.y>413){p.y=413;p.vy=-Math.abs(p.vy)}if(p.y<top){p.y=top;p.vy=Math.abs(p.vy)}}
+      a.dot(p.x,p.y,11,['#bfe6ff','#3cb4ff','#ffb36b'][st])});
+    a.text(['SOLID','LIQUID','GAS'][st],100,220,30);a.text(T+' °C',700,220,30);
+    a.say(['Solid (ice): particles are tightly packed and only vibrate in place.','Liquid (water): particles stay close but slide past each other. Heating makes them move faster.','Gas (vapour): particles are far apart and move freely to fill the whole container.'][st]+' Shown for water.')})},
+solar(a){const N=['Mercury','Venus','Earth','Mars','Jupiter','Saturn','Uranus','Neptune'],C=['#b5aca0','#f1c27d','#3f9dff','#e0603a','#d9a878','#e8d08a','#8fe3e6','#5a7cf0'],R=[6,9,10,8,19,16,13,13],
+  F=['Nearest to the Sun. A small rocky planet.','Brightest planet and the hottest. Called the Morning or Evening Star.','The Blue Planet, our home. It has one Moon.','The Red Planet. It has two moons.','A giant gas planet with many moons.','A giant planet famous for its rings.','An outer planet; needs a telescope.','The farthest planet; needs a telescope.'];
+  let sel=2,quizP=null,score=0,pos=[],speed=1;
+  const ask=()=>{quizP=Math.random()*8|0;a.say(`Find it: tap the planet number ${quizP+1} from the Sun.`)};
+  a.choose('Orbit speed',['Pause','Slow','Fast'],j=>speed=[0,1,4][j],1);a.button('Planet hunt',()=>{score=0;ask()});
+  a.drag((x,y)=>{const i=pos.findIndex(p=>Math.hypot(p[0]-x,p[1]-y)<24);if(i<0)return false;sel=i;
+    if(quizP!=null){if(i===quizP){beep(true);if(++score===5){quizP=null;a.win();a.say('You found 5 planets. Well done!')}else ask()}else{beep(false);a.say(`That is ${N[i]}. Count outwards from the Sun to planet ${quizP+1}.`)}}else a.say(`${N[i]}: ${F[i]}`)});
+  a.say('Tap any planet. Sizes and distances are not to scale.');let time=0;
+  a.loop((t,dt)=>{time+=dt*speed;a.dot(400,225,26,'#ffcf3a');a.dot(400,225,34,'rgba(255,190,40,.25)');
+    N.forEach((n,i)=>{const rx=58+i*45,ry=34+i*25,an=i*1.9+time/(1+i*.8)*.9;a.g.strokeStyle='rgba(150,165,230,.3)';a.g.lineWidth=1;a.g.beginPath();a.g.ellipse(400,225,rx,ry,0,0,TAU);a.g.stroke();
+      const x=400+rx*Math.cos(an),y=225+ry*Math.sin(an);pos[i]=[x,y];a.dot(x,y,R[i],C[i]);if(i===5){a.g.strokeStyle='#e8d08a';a.g.lineWidth=2;a.g.beginPath();a.g.ellipse(x,y,28,8,-.35,0,TAU);a.g.stroke()}
+      if(i===sel&&quizP==null){a.g.strokeStyle='#fff';a.g.beginPath();a.g.arc(x,y,R[i]+6,0,TAU);a.g.stroke();a.text(n,x,y-R[i]-16,16)}})})},
+ph(a){const S=[['Lemon juice',1],['Vinegar',1],['Amla juice',1],['Soap solution',2],['Baking soda',2],['Lime water',2],['Salt water',0],['Sugar water',0]];
+  const Ind=['Blue litmus','Red litmus','Turmeric','Red rose extract'];
+  const C=[['#4a6fe3','#e2405c','#4a6fe3'],['#e2405c','#e2405c','#4a6fe3'],['#f2c218','#f2c218','#9c3f22'],['#e88aa8','#d6275a','#3f9d5a']];
+  let s=0,i=0;a.choose('Liquid',S.map(x=>x[0]),j=>s=j);a.choose('Indicator',Ind,j=>i=j);
+  a.loop(t=>{const k=S[s][1],c=C[i][k],g=a.g;a.box(250,120,160,260,'rgba(200,220,255,.15)',20);a.box(258,190+Math.sin(t*2)*3,144,182,c,16);
+    for(let b=0;b<8;b++)a.dot(275+b*16,360-((t*40+b*37)%150),4,'rgba(255,255,255,.4)');
+    a.text(S[s][0],330,90,24);a.text(Ind[i],330,410,20,'#aab6ee');a.box(500,150,120,200,c,12);a.text('Colour seen',560,125,16);
+    const nat=['Neutral','Acidic','Basic'][k];const note=i<2?(k===1?'Acids turn blue litmus red.':k===2?'Bases turn red litmus blue.':'Neutral liquids change neither litmus.'):i===2?(k===2?'Turmeric turns reddish-brown in a base.':'Turmeric stays yellow in acids and neutral liquids.'):(k===1?'Rose extract turns reddish in acids.':k===2?'Rose extract turns greenish in bases.':'No clear change in a neutral liquid.');
+    a.say(`${S[s][0]} is ${nat}. ${note}`)})},
+circuit(a){let on=false,cells=1,mat=0,dev=0,rev=false;const M=[['Copper wire',1,'#d98e4a'],['Iron nail',1,'#9aa3b5'],['Plastic',0,'#e2586f'],['Dry wood',0,'#8a5a33'],['Aluminium foil',1,'#d5dbe8']];
+  a.button('Switch ON / OFF',()=>on=!on);a.choose('Cells',['1','2'],j=>cells=j+1);a.choose('Lamp',['Bulb','LED'],j=>dev=j);a.button('Reverse cells',()=>rev=!rev);a.choose('Gap filled with',M.map(x=>x[0]),j=>mat=j);
+  a.loop(t=>{const g=a.g,cond=M[mat][1],flow=on&&cond&&!(dev===1&&rev),path=[[150,110],[650,110],[650,360],[150,360],[150,110]];
+    g.strokeStyle='#d98e4a';g.lineWidth=7;g.strokeRect(150,110,500,250);
+    a.box(300,330,200,60,'#0b1030');for(let c=0;c<cells;c++){const x=300+c*(200/cells);a.box(x+8,335,200/cells-22,50,'#3a9d6a');const p=rev?x+4:x+200/cells-14;a.box(p,348,10,24,'#ddd',2);a.text(rev?'+  −':'−  +',x+200/cells/2-4,360,22)}
+    a.box(600,200,100,80,'#0b1030');a.box(622,205,56,70,M[mat][2]);a.text(M[mat][0],560,240,17,'#fff','right');
+    a.box(100,200,100,80,'#0b1030');a.dot(150,210,7,'#fff');a.dot(150,270,7,'#fff');a.line(150,270,on?150:110,on?210:222,'#fff',6);a.text(on?'ON':'OFF',215,240,18,'#fff','left');
+    a.box(355,70,90,70,'#0b1030');
+    if(flow){const gl=g.createRadialGradient(400,100,5,400,100,70*cells);gl.addColorStop(0,dev?'rgba(80,255,160,.9)':'rgba(255,220,80,.9)');gl.addColorStop(1,'rgba(255,220,80,0)');a.dot(400,100,70*cells,gl)}
+    a.dot(400,100,34,flow?(dev?'#6dffb0':'#ffe36b'):'#47507d');a.box(382,128,36,18,'#aaa',3);a.text(dev?'LED':'BULB',400,40,16);
+    if(flow){for(let k=0;k<20;k++){let d=((t*90*cells*(rev?-1:1)+k*75)%1500+1500)%1500,i=0;while(d>(i%2?250:500)){d-=i%2?250:500;i++}const[x1,y1]=path[i],[x2,y2]=path[i+1],L=i%2?250:500;a.dot(x1+(x2-x1)*d/L,y1+(y2-y1)*d/L,5,'#7fe7ff')}}
+    a.say(!on?'The switch is OFF, so the circuit is open. Turn it on.':!cond?`${M[mat][0]} is an insulator. No current flows.`:dev&&rev?'The LED is connected the wrong way round, so it does not glow. A bulb would.':`Closed circuit: ${M[mat][0]} conducts and the lamp glows${cells>1?' brighter with 2 cells':''}.`)})},
+heat(a){let t0=null,el_=0;const R=[['Copper',1],['Aluminium',.65],['Iron',.28],['Wood',.012]];
+  a.button('Light the candles',()=>{t0=1;el_=0});a.button('Reset',()=>{t0=null;el_=0});
+  a.loop((t,dt)=>{if(t0)el_+=dt;R.forEach(([n,k],r)=>{const y=70+r*95,reach=Math.min(1,Math.sqrt(el_*k/14));
+    const gr=a.g.createLinearGradient(160,0,720,0);gr.addColorStop(0,el_?'#ff5a3c':'#8d96b8');gr.addColorStop(Math.max(.01,reach),el_?'#ffb347':'#8d96b8');gr.addColorStop(Math.min(1,reach+.1),r===3?'#8a5a33':'#8d96b8');a.box(160,y,560,18,gr,6);
+    a.text(n,80,y+9,18);if(t0){a.dot(172,y+44+Math.sin(t*14+r)*3,13,'#ffae2b');a.box(164,y+55,16,20,'#eee',2)}
+    [.25,.5,.75,1].forEach(p=>{const fell=reach>=p*.97,x=160+p*545;const py=fell?y+55:y+22;a.dot(x,py,6,'#f7e9b0');a.line(x,py,x,py+20,'#cfd6ff',3)})});
+    a.say(t0?'Pins fall as the wax melts, nearest the flame first. Copper passes heat fastest, wood hardly at all.':'Predict: on which rod will the pins fall first? Then light the candles.')})},
+pendulum(a){let L=1,m=2,th=.5,w=0,n=0,prev=1,clock=0;const reset=()=>{th=.5;w=0;n=0;clock=0;prev=1};
+  a.slider('String length (m)',.2,2,1,.1,v=>{L=v;reset()});a.slider('Bob mass (units)',1,5,2,1,v=>{m=v;reset()});a.button('Release again',reset);
+  a.loop((t,dt)=>{for(let i=0;i<8;i++){w+=-9.8/L*Math.sin(th)*dt/8;th+=w*dt/8}clock+=dt;if(prev>0&&th<=0)n++;prev=th;
+    const P=60+L*170,x=300+Math.sin(th)*P,y=40+Math.cos(th)*P;a.box(230,28,140,12,'#8fa0e8',3);a.line(300,40,x,y,'#dfe6ff',2);a.dot(x,y,12+m*5,'#ffc44d');
+    const T=TAU*Math.sqrt(L/9.8)*1.016;a.text('Time period',640,120,20,'#aab6ee');a.text(T.toFixed(2)+' s',640,165,46);a.text('Oscillations: '+n,640,240,22);a.text('Stopwatch: '+clock.toFixed(1)+' s',640,280,22);
+    a.say('Change the mass: the time period stays the same. Change the length: a longer string swings more slowly.')})},
+mirror(a){let ang=45,tx,hits=0;const neu=()=>tx=80+Math.random()*640;neu();const s=a.slider('Turn the mirror (°)',10,80,45,1,v=>ang=v);
+  let hitFlag=0;a.button('Fire check',()=>{const x=hitX();if(x!=null&&Math.abs(x-tx)<{easy:45,medium:28,hard:16}[level]){beep(true);if(++hits===3)a.win();toast('Target hit!');neu()}else{beep(false);toast('Missed. Turn the mirror and try again.')}});
+  const hitX=()=>{const d=2*ang*Math.PI/180;const dx=Math.cos(d),dy=-Math.sin(d);if(dy>=-0.02)return null;return 400+dx*(60-300)/dy};
+  a.loop(()=>{const r=ang*Math.PI/180;a.box(20,285,70,30,'#8fa0e8',6);a.line(90,300,400,300,'#ff4d6d',4);
+    const d=2*r,x=400+Math.cos(d)*600,y=300-Math.sin(d)*600;a.line(400,300,x,y,'#ff4d6d',4);
+    a.line(400-60*Math.cos(r),300+60*Math.sin(r),400+60*Math.cos(r),300-60*Math.sin(r),'#bfefff',8);
+    const nx=-Math.sin(r),ny=-Math.cos(r);a.g.setLineDash([6,6]);a.line(400,300,400+nx*120,300+ny*120,'#ffc44d',2);a.g.setLineDash([]);
+    const R={easy:45,medium:28,hard:16}[level];a.dot(tx,60,R,'#fff');a.dot(tx,60,R*.65,'#e8435f');a.dot(tx,60,R*.28,'#fff');a.text(`Targets hit: ${hits} / 3`,680,410,20);
+    a.say(`Angle of incidence = ${90-ang}° and angle of reflection = ${90-ang}° (dotted line is the normal). Aim the red beam at the target.`)})},
+eclipse(a){let m=Math.PI/2;a.drag(()=>true,(x,y)=>m=Math.atan2(y-225,x-500));
+  a.button('Set solar eclipse',()=>m=Math.PI);a.button('Set lunar eclipse',()=>m=0);
+  a.loop(()=>{const g=a.g,E=[500,225],M=[E[0]+150*Math.cos(m),E[1]+150*Math.sin(m)];a.dot(60,225,85,'rgba(255,190,40,.25)');a.dot(60,225,60,'#ffcf3a');a.text('Sun',60,225,22,'#3a2a05');
+    const solar=Math.abs(Math.sin(m))<.14&&Math.cos(m)<0,lunar=Math.abs(Math.sin(m))<.14&&Math.cos(m)>0;
+    g.fillStyle='rgba(0,0,0,.65)';g.beginPath();g.moveTo(500,183);g.lineTo(790,205);g.lineTo(790,245);g.lineTo(500,267);g.fill();
+    if(Math.cos(m)<0){g.beginPath();g.moveTo(M[0],M[1]-18);g.lineTo(M[0]+125,M[1]);g.lineTo(M[0],M[1]+18);g.fill()}
+    g.strokeStyle='rgba(150,165,230,.4)';g.setLineDash([5,7]);g.beginPath();g.arc(500,225,150,0,TAU);g.stroke();g.setLineDash([]);
+    a.dot(E[0],E[1],42,'#3f9dff');a.dot(488,215,14,'#3fbf70');a.text('Earth',500,290,17);a.dot(M[0],M[1],18,lunar?'#b8452f':'#dcdfea');a.text('Moon',M[0],M[1]-32,17);
+    a.say(solar?'SOLAR eclipse: the Moon is between the Sun and Earth. Never look at it without proper protection.':lunar?'LUNAR eclipse: Earth is between the Sun and Moon. The Moon often looks red. Safe to watch.':'Drag the Moon around Earth and line up all three to make an eclipse.')})},
+cell(a){let type=0,sel=null,pts={};const info={Membrane:'Cell membrane: thin porous layer that lets materials in and out.',Cytoplasm:'Cytoplasm: jelly-like filling where most life processes happen.',Nucleus:'Nucleus: control centre of the cell.',Wall:'Cell wall: rigid outer layer that supports the cell.',Chloroplast:'Chloroplast: makes food by photosynthesis.',Vacuole:'Vacuole: a large storage sac in plant cells.',Nucleoid:'Bacteria have no well-defined nucleus. Their genetic material lies free.'};
+  a.choose('Cell',['Animal','Plant','Bacterium'],j=>{type=j;sel=null});
+  a.drag((x,y)=>{const hit=Object.entries(pts).find(([,p])=>Math.hypot(p[0]-x,p[1]-y)<30);if(hit)sel=hit[0];return!!hit});
+  a.loop(t=>{const g=a.g,E=(x,y,rx,ry,f,s,w=6)=>{g.beginPath();g.ellipse(x,y,rx,ry,0,0,TAU);g.fillStyle=f;g.fill();if(s){g.strokeStyle=s;g.lineWidth=w;g.stroke()}};
+    if(type===0){E(400,225,230,170,'#f2a7b8','#c2486a');E(350,210,62,58,'#7a4fd6','#4b2a9a');for(let i=0;i<9;i++)a.dot(470+Math.cos(i*2+t*.3)*90,240+Math.sin(i*3)*90,8,'#d86b87');pts={Membrane:[630,225],Cytoplasm:[480,320],Nucleus:[350,210]}}
+    else if(type===1){a.box(170,55,460,340,'#2f7d3d',30);a.box(186,71,428,308,'#bdf0a8',22);g.strokeStyle='#4aa055';g.lineWidth=4;g.strokeRect(190,75,420,300);E(440,235,120,100,'#9fd8f2','#4f9fc4',4);E(265,150,48,44,'#7a4fd6','#4b2a9a');[[250,300],[320,340],[520,110],[380,105],[570,300]].forEach(([x,y])=>E(x,y,30,16,'#2e9b45','#17662a',3));pts={Wall:[175,225],Membrane:[611,160],Nucleus:[265,150],Vacuole:[440,235],Chloroplast:[250,300],Cytoplasm:[345,200]}}
+    else{g.strokeStyle='#ffd37a';g.lineWidth=5;g.beginPath();for(let i=0;i<120;i+=6)g.lineTo(590+i,225+Math.sin(i/12+t*5)*26);g.stroke();a.box(200,130,400,190,'#e59a3a',95);a.box(216,146,368,158,'#ffd9a0',80);g.strokeStyle='#7a4fd6';g.lineWidth=5;g.beginPath();for(let i=0;i<60;i++)g.lineTo(370+Math.sin(i*1.7)*60,225+Math.cos(i*2.3)*40);g.stroke();pts={Wall:[205,225],Membrane:[500,148],Nucleoid:[370,225],Cytoplasm:[500,250]}}
+    Object.entries(pts).forEach(([n,[x,y]])=>{a.dot(x,y,9,n===sel?'#ffcf3a':'#fff');a.dot(x,y,4,'#0b1030');if(n===sel){a.box(x-70,y-44,140,28,'#0b1030');a.text(n,x,y-30,17)}});
+    a.say(sel?info[sel]:'Tap a white dot to name each part. Compare the three cells.')})},
+emag(a){let N=20,cells=1,core=true,on=false;a.slider('Turns of wire',5,50,20,5,v=>N=v);a.choose('Cells',['1','2','3'],j=>cells=j+1);a.button('Iron core in / out',()=>core=!core);a.button('Switch ON / OFF',()=>on=!on);
+  a.loop(t=>{const n=on?Math.round(N*cells*(core?1:.2)/6):0;a.box(180,120,440,40,core?'#8d96b8':'rgba(141,150,184,.15)',8);
+    for(let i=0;i<N/1.6;i++){const x=220+i*360/(50/1.6);a.g.strokeStyle='#e8873a';a.g.lineWidth=5;a.g.beginPath();a.g.ellipse(x,140,8,30,.2,0,TAU);a.g.stroke()}
+    for(let i=0;i<40;i++){const held=i<n;const x=held?190+(i%8)*14:200+(i*47)%420,y=held?165+(i/8|0)*30+Math.sin(t*3+i)*2:410-(i%3)*9;a.line(x,y,x+(held?3:18),y+(held?24:4),'#dfe6ff',3)}
+    a.text(`Clips lifted: ${n}`,650,60,26,'#ffc44d');a.text(on?'Current ON':'Current OFF',150,60,22);
+    a.say(!on?'No current, no magnetism. Switch it on.':'More turns, more current and an iron core make the electromagnet stronger. (Clip count is a simple model.)')})},
+pressure(a){let F=200,A=4;a.slider('Force (N)',50,500,200,50,v=>F=v);a.slider('Contact area (m²)',1,10,4,1,v=>A=v);
+  a.loop(()=>{const p=F/A,d=Math.min(150,p*.4),w=40+A*40;a.box(0,290,800,160,'#c9a15a',0);a.box(400-w/2,290,w,d,'#0b1030',4);a.box(400-w/2+4,200+d,w-8,90,'#7a4fd6',8);
+    a.arrow(400,50,400,190+d,'#ffc44d',4+F/60);a.text(F+' N',460,90,22);a.text(`Pressure = ${F} ÷ ${A} = ${p.toFixed(1)} Pa`,400,30,24);
+    a.say('Same force on a smaller area gives more pressure, so the block sinks deeper into the sand.')})},
+density(a){const O=[['Wooden block',.6,'#a9713c'],['Ice cube',.92,'#cdefff'],['Cork',.24,'#d8b07a'],['Iron block',7.8,'#8d96b8'],['Stone',2.6,'#777a85'],['Plastic ball',.9,'#e8435f']];
+  const L=[['Water',1,'rgba(60,150,255,.55)'],['Cooking oil',.92,'rgba(240,200,60,.55)'],['Salt water',1.2,'rgba(80,210,190,.55)']];
+  let o=0,l=0,y=60,v=0;const drop=()=>{y=40;v=0};a.choose('Object',O.map(x=>x[0]),j=>{o=j;drop()});a.choose('Liquid',L.map(x=>x[0]),j=>{l=j;drop()});
+  a.loop((t,dt)=>{const d=O[o][1],r=d/L[l][1],goal=r>.995?340:170-70+Math.min(.99,r)*70;v+=(goal-y)*30*dt;v*=Math.pow(.08,dt);y+=v*dt;if(y>340){y=340;v=0}
+    a.box(225,170,250,245,L[l][2],10);a.box(315,y,70,70,O[o][2],o===5?35:8);a.box(225,170,250,245,'rgba(255,255,255,.04)',10);
+    a.text(O[o][0]+': '+d+' g/cm³',640,160,20);a.text(L[l][0]+': '+L[l][1]+' g/cm³',640,200,20);
+    a.say(r<.995?'It floats: the object is less dense than the liquid.':r>1.005?'It sinks: the object is denser than the liquid.':'Nearly equal density: it barely stays up.')})},
+optics(a){const T=['Concave mirror','Convex mirror','Convex lens','Concave lens'];let k=0,u=250;a.choose('',T,j=>k=j);a.slider('Object distance',40,360,250,5,v=>u=v);
+  a.loop(()=>{const g=a.g,f=110,mir=k<2,conv=k===0||k===2,F=conv?f:-f,cx=mir?520:400,cy=235,h=80;
+    let v=u===F?1e5:1/(1/F-1/u);const m=-v/u,ix=mir?cx-v:cx+v,hi=m*h,ox=cx-u;
+    a.line(0,cy,800,cy,'#566',1);g.strokeStyle='#9fe8ff';g.lineWidth=6;
+    if(mir){g.beginPath();g.moveTo(cx+(conv?-35:35),cy-170);g.quadraticCurveTo(cx+(conv?35:-35),cy,cx+(conv?-35:35),cy+170);g.stroke()}
+    else{g.beginPath();if(conv)g.ellipse(cx,cy,18,170,0,0,TAU);else{g.moveTo(cx-18,cy-170);g.lineTo(cx+18,cy-170);g.quadraticCurveTo(cx,cy,cx+18,cy+170);g.lineTo(cx-18,cy+170);g.quadraticCurveTo(cx,cy,cx-18,cy-170)}g.stroke()}
+    (mir?[cx-F]:[cx-f,cx+f]).forEach(x=>{a.dot(x,cy,5,'#ffc44d');a.text('F',x,cy+20,16,'#ffc44d')});
+    const virt=v<0,dir=mir?-1:1;
+    const ray=(py,c)=>{a.line(ox,cy-h,cx,py,c,2);const dx=ix-cx,dy=(cy-hi)-py;let ux=dx,uy=dy;if(ux*dir<0){ux=-ux;uy=-uy}const s=700/Math.hypot(ux,uy);a.line(cx,py,cx+ux*s,py+uy*s,c,2);if(virt){g.setLineDash([6,6]);a.line(cx,py,ix,cy-hi,c,1);g.setLineDash([])}};
+    ray(cy-h,'#ff7da0');ray(cy,'#ffc44d');
+    a.arrow(ox,cy,ox,cy-h,'#4ee0a8',6);a.text('Object',ox,cy+20,16,'#4ee0a8');
+    if(Math.abs(v)<2000){a.arrow(ix,cy,ix,cy-hi,'#c9a7ff',6);a.text('Image',ix,cy+(hi>0?38:-16),16,'#c9a7ff')}
+    a.say(Math.abs(v)>2000?'The object is at the focus: rays leave parallel and no image forms nearby.':`${T[k]}: image is ${hi>0?'erect':'inverted'} and ${Math.abs(m)>1.02?'enlarged':Math.abs(m)<.98?'diminished':'the same size'}.`)})},
+moon(a){let d=4;const s=a.slider('Day after new moon',0,29,4,1,v=>d=v);let play=false,acc=0;a.button('Play / pause',()=>play=!play);
+  const name=x=>x<1||x>28.5?'New moon (Amavasya)':x<6.5?'Waxing crescent':x<8.5?'First quarter':x<13.5?'Waxing gibbous':x<16?'Full moon (Purnima)':x<21?'Waning gibbous':x<23.5?'Last quarter':'Waning crescent';
+  a.loop((t,dt)=>{if(play){acc+=dt*3;if(acc>1){acc=0;d=(d+1)%30;s.set(d)}}const g=a.g,ph=d/29.5*TAU,R=120,cx=250,cy=215;
+    a.dot(cx,cy,R,'#2a3058');const k=Math.cos(ph),waxing=ph<=Math.PI;g.fillStyle='#f2f0d8';g.beginPath();
+    g.arc(cx,cy,R,-Math.PI/2,Math.PI/2,!waxing);g.ellipse(cx,cy,Math.abs(k)*R,R,0,Math.PI/2,-Math.PI/2,waxing?k>0:k<0);g.fill();
+    a.text('View from Earth',cx,60,18,'#aab6ee');a.text(name(d),cx,385,26);
+    const ox=610,oy=215;a.text('View from above',ox,60,18,'#aab6ee');a.dot(ox,oy,24,'#3f9dff');a.arrow(790,oy,745,oy,'#ffcf3a');a.text('Sunlight',750,oy-24,15,'#ffcf3a');
+    const mx=ox+Math.cos(ph)*105,my=oy-Math.sin(ph)*105;a.dot(mx,my,18,'#2a3058');g.fillStyle='#f2f0d8';g.beginPath();g.arc(mx,my,18,-Math.PI/2,Math.PI/2);g.fill();
+    a.say((d>0&&d<15?'Shukla Paksha: the bright part is growing. ':d>=15?'Krishna Paksha: the bright part is shrinking. ':'')+'Phases are not caused by Earth’s shadow.')})},
+food(a){const N=['Grass','Grasshopper','Frog','Snake'];let gone=-1,pop=[1,1,1,1];
+  a.choose('Remove',['Nothing',...N],j=>gone=j-1);
+  a.loop((t,dt)=>{let goal=[1,1,1,1];
+    if(gone===0)goal=[0,.1,.1,.1];if(gone===1)goal=[1.5,0,.2,.4];if(gone===2)goal=[.5,1.8,0,.2];if(gone===3)goal=[.7,.6,1.8,0];
+    goal.forEach((v,i)=>pop[i]+=(v-pop[i])*Math.min(1,dt*1.5));
+    N.forEach((n,i)=>{const x=100+i*200;const c=['#4ee0a8','#c5e04e','#3cb4ff','#ffa24d'][i];if(i<3)a.arrow(x+55,120,x+145,120,'#8fa0e8');a.dot(x,120,48,c);a.text(n,x,120,n.length>8?15:19,'#0b1030');
+      a.box(x-34,400-pop[i]*100,68,pop[i]*100+2,c,6);a.text(Math.round(pop[i]*100)+'%',x,425,18);if(gone===i){a.line(x-40,80,x+40,160,'#ff4d6d',7);a.line(x+40,80,x-40,160,'#ff4d6d',7)}});
+    a.text('Energy flows along the arrows. Bars show population (simple model).',400,30,18,'#aab6ee');
+    a.say(gone<0?'A balanced food chain. Remove one living thing and watch the others.':gone===0?'Without producers, everything above them loses food.':`Without ${N[gone].toLowerCase()}s, the one it ate grows and the one that ate it drops.`)})}
+};
+route();layout();
+
+</script>
+
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js").catch(console.error);
+  });
+}
+</script>
+
+</body></html>
