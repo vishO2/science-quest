@@ -1,0 +1,27 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "fullscreen",
+  "name": "Science Quest",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Science Quest",
+  "start_url": "/https://vish02.github.io/science-quest/",
+  "theme_color": "#ffffff",
+  "lang": "en",
+  "display_override": [
+    "minimal-ui",
+    "fullscreen",
+    "browser",
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "iarc_rating_id": "8",
+  "prefer_related_applications": true,
+  "categories": [
+    "books",
+    "books &amp; reference",
+    "education"
+  ],
+  "description": "Science Quest is an interactive science learning application designed for students of Classes 6 to 8. It makes learning science exciting, engaging and easy through interactive lessons, visual explanations, scientific activities and quizzes.\n\nExplore the fascinating worlds of Physics, Chemistry and Biology while developing curiosity, creativity and scientific thinking."
+}
